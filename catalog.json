@@ -1,0 +1,1227 @@
+{
+  "schema_version": 1,
+  "source_bucket": "mushroom-house-visual-assets",
+  "published_at": "2026-11-27T11:18:40.797501+00:00",
+  "assets": [
+    {
+      "path": "animations/gifs/butter_bread/2c9c322e54136e372f0ce4ee29c31e75438fd6a1d084c8a932c02cb35f6699e3.gif",
+      "category": "animations/gifs",
+      "filename": "2c9c322e54136e372f0ce4ee29c31e75438fd6a1d084c8a932c02cb35f6699e3.gif",
+      "generation": "1795194954562875",
+      "bytes": 618833,
+      "sha256": "2c9c322e54136e372f0ce4ee29c31e75438fd6a1d084c8a932c02cb35f6699e3",
+      "content_type": "image/gif",
+      "updated": "2026-11-20T17:15:54.565000+00:00"
+    },
+    {
+      "path": "animations/gifs/butter_bread/39bbfe8ebce9ed99f9a8cc5df22c2f8f77656afef6c3f86f3ebf80e92c22bac7.gif",
+      "category": "animations/gifs",
+      "filename": "39bbfe8ebce9ed99f9a8cc5df22c2f8f77656afef6c3f86f3ebf80e92c22bac7.gif",
+      "generation": "1795198470240322",
+      "bytes": 490658,
+      "sha256": "39bbfe8ebce9ed99f9a8cc5df22c2f8f77656afef6c3f86f3ebf80e92c22bac7",
+      "content_type": "image/gif",
+      "updated": "2026-11-20T18:14:30.244000+00:00"
+    },
+    {
+      "path": "animations/gifs/butter_bread/59a5bc6c6dd652d24314de7fe16729d582ea0c43bec728d81eb1552edae843e7.gif",
+      "category": "animations/gifs",
+      "filename": "59a5bc6c6dd652d24314de7fe16729d582ea0c43bec728d81eb1552edae843e7.gif",
+      "generation": "1795353766565735",
+      "bytes": 553009,
+      "sha256": "59a5bc6c6dd652d24314de7fe16729d582ea0c43bec728d81eb1552edae843e7",
+      "content_type": "image/gif",
+      "updated": "2026-11-22T13:22:46.568000+00:00"
+    },
+    {
+      "path": "animations/gifs/butter_bread/6afdff128163239e60ac224025d456f0e3a2553a744452cba99f6a98ff448ca7.gif",
+      "category": "animations/gifs",
+      "filename": "6afdff128163239e60ac224025d456f0e3a2553a744452cba99f6a98ff448ca7.gif",
+      "generation": "1795198523337237",
+      "bytes": 714629,
+      "sha256": "6afdff128163239e60ac224025d456f0e3a2553a744452cba99f6a98ff448ca7",
+      "content_type": "image/gif",
+      "updated": "2026-11-20T18:15:23.341000+00:00"
+    },
+    {
+      "path": "animations/gifs/butter_bread/91ae95f230d8ca970ffd4b15e6ae7c7d49946021065854c0f908a3e75cae970b.gif",
+      "category": "animations/gifs",
+      "filename": "91ae95f230d8ca970ffd4b15e6ae7c7d49946021065854c0f908a3e75cae970b.gif",
+      "generation": "1795198470666409",
+      "bytes": 646137,
+      "sha256": "91ae95f230d8ca970ffd4b15e6ae7c7d49946021065854c0f908a3e75cae970b",
+      "content_type": "image/gif",
+      "updated": "2026-11-20T18:14:30.668000+00:00"
+    },
+    {
+      "path": "animations/gifs/butter_bread/95df48facbacdb2c3d7419bb44d75b508bf3a41719ba8dc7bd8e1e3eac2845e1.gif",
+      "category": "animations/gifs",
+      "filename": "95df48facbacdb2c3d7419bb44d75b508bf3a41719ba8dc7bd8e1e3eac2845e1.gif",
+      "generation": "1795353509966725",
+      "bytes": 1076076,
+      "sha256": "95df48facbacdb2c3d7419bb44d75b508bf3a41719ba8dc7bd8e1e3eac2845e1",
+      "content_type": "image/gif",
+      "updated": "2026-11-22T13:18:29.972000+00:00"
+    },
+    {
+      "path": "animations/gifs/butter_bread/df3d18d22aa3fd47e6ada8c81bf0c7e27480c466a82dc5fa37b367394136d137.gif",
+      "category": "animations/gifs",
+      "filename": "df3d18d22aa3fd47e6ada8c81bf0c7e27480c466a82dc5fa37b367394136d137.gif",
+      "generation": "1795198522786385",
+      "bytes": 588491,
+      "sha256": "df3d18d22aa3fd47e6ada8c81bf0c7e27480c466a82dc5fa37b367394136d137",
+      "content_type": "image/gif",
+      "updated": "2026-11-20T18:15:22.789000+00:00"
+    },
+    {
+      "path": "animations/gifs/butter_bread/e57dc774a578350c1538939e0bb455bcd870a063e7bc40b41c98f2f5e68dc6fc.gif",
+      "category": "animations/gifs",
+      "filename": "e57dc774a578350c1538939e0bb455bcd870a063e7bc40b41c98f2f5e68dc6fc.gif",
+      "generation": "1795353767883953",
+      "bytes": 523100,
+      "sha256": "e57dc774a578350c1538939e0bb455bcd870a063e7bc40b41c98f2f5e68dc6fc",
+      "content_type": "image/gif",
+      "updated": "2026-11-22T13:22:47.886000+00:00"
+    },
+    {
+      "path": "animations/gifs/butter_bread/f18e8d9b8352e688a6bc23877dffc3b07f1724ead05c921e3c2ae6afd49d6ceb.gif",
+      "category": "animations/gifs",
+      "filename": "f18e8d9b8352e688a6bc23877dffc3b07f1724ead05c921e3c2ae6afd49d6ceb.gif",
+      "generation": "1795198523649325",
+      "bytes": 704920,
+      "sha256": "f18e8d9b8352e688a6bc23877dffc3b07f1724ead05c921e3c2ae6afd49d6ceb",
+      "content_type": "image/gif",
+      "updated": "2026-11-20T18:15:23.652000+00:00"
+    },
+    {
+      "path": "animations/gifs/butter_bread/f37684941777ea7b8fd01dd37ce19ebb84eded00fbe2f9e73b6561980d680b86.gif",
+      "category": "animations/gifs",
+      "filename": "f37684941777ea7b8fd01dd37ce19ebb84eded00fbe2f9e73b6561980d680b86.gif",
+      "generation": "1795198523067964",
+      "bytes": 614439,
+      "sha256": "f37684941777ea7b8fd01dd37ce19ebb84eded00fbe2f9e73b6561980d680b86",
+      "content_type": "image/gif",
+      "updated": "2026-11-20T18:15:23.070000+00:00"
+    },
+    {
+      "path": "animations/gifs/dancing_rabbits/016ef8c0d4756448c9cc3b3b0ddb93bf2e4725d02b9889794d590cf041b56d8a.gif",
+      "category": "animations/gifs",
+      "filename": "016ef8c0d4756448c9cc3b3b0ddb93bf2e4725d02b9889794d590cf041b56d8a.gif",
+      "generation": "1795417415096802",
+      "bytes": 639994,
+      "sha256": "016ef8c0d4756448c9cc3b3b0ddb93bf2e4725d02b9889794d590cf041b56d8a",
+      "content_type": "image/gif",
+      "updated": "2026-11-23T07:03:35.102000+00:00"
+    },
+    {
+      "path": "animations/gifs/dancing_rabbits/1ea41eb2f598a4c8d3d763fd6452add7565369189696365822f6b9d53a46dca3.gif",
+      "category": "animations/gifs",
+      "filename": "1ea41eb2f598a4c8d3d763fd6452add7565369189696365822f6b9d53a46dca3.gif",
+      "generation": "1795358347041610",
+      "bytes": 878895,
+      "sha256": "1ea41eb2f598a4c8d3d763fd6452add7565369189696365822f6b9d53a46dca3",
+      "content_type": "image/gif",
+      "updated": "2026-11-22T14:39:07.044000+00:00"
+    },
+    {
+      "path": "animations/gifs/dancing_rabbits/2b7ed52f25eaa32aec796b4207edcda7a5b31c96b4de302b3c52a3a18777d5a5.gif",
+      "category": "animations/gifs",
+      "filename": "2b7ed52f25eaa32aec796b4207edcda7a5b31c96b4de302b3c52a3a18777d5a5.gif",
+      "generation": "1795358340267298",
+      "bytes": 961385,
+      "sha256": "2b7ed52f25eaa32aec796b4207edcda7a5b31c96b4de302b3c52a3a18777d5a5",
+      "content_type": "image/gif",
+      "updated": "2026-11-22T14:39:00.270000+00:00"
+    },
+    {
+      "path": "animations/gifs/dancing_rabbits/2d8eefeb3d4d396e4fd52e08b4ba400c40c352b77f90bf47251e23981e5c2959.gif",
+      "category": "animations/gifs",
+      "filename": "2d8eefeb3d4d396e4fd52e08b4ba400c40c352b77f90bf47251e23981e5c2959.gif",
+      "generation": "1795358348915618",
+      "bytes": 828510,
+      "sha256": "2d8eefeb3d4d396e4fd52e08b4ba400c40c352b77f90bf47251e23981e5c2959",
+      "content_type": "image/gif",
+      "updated": "2026-11-22T14:39:08.918000+00:00"
+    },
+    {
+      "path": "animations/gifs/dancing_rabbits/454897a965edac0c51c16a7ddd538a86bd80908a7c3a35c551be09670fb1de7f.gif",
+      "category": "animations/gifs",
+      "filename": "454897a965edac0c51c16a7ddd538a86bd80908a7c3a35c551be09670fb1de7f.gif",
+      "generation": "1795358342930406",
+      "bytes": 821695,
+      "sha256": "454897a965edac0c51c16a7ddd538a86bd80908a7c3a35c551be09670fb1de7f",
+      "content_type": "image/gif",
+      "updated": "2026-11-22T14:39:02.934000+00:00"
+    },
+    {
+      "path": "animations/gifs/dancing_rabbits/513f6221e2906d5e58504ca5c56f893cf6dcc9fb777087338a73f006f7f58b96.gif",
+      "category": "animations/gifs",
+      "filename": "513f6221e2906d5e58504ca5c56f893cf6dcc9fb777087338a73f006f7f58b96.gif",
+      "generation": "1795358345738397",
+      "bytes": 707113,
+      "sha256": "513f6221e2906d5e58504ca5c56f893cf6dcc9fb777087338a73f006f7f58b96",
+      "content_type": "image/gif",
+      "updated": "2026-11-22T14:39:05.741000+00:00"
+    },
+    {
+      "path": "animations/gifs/dancing_rabbits/7503d04714fb137461bda5c4682ff787bb5256aeff16395251b17f2b7b7aa2e0.gif",
+      "category": "animations/gifs",
+      "filename": "7503d04714fb137461bda5c4682ff787bb5256aeff16395251b17f2b7b7aa2e0.gif",
+      "generation": "1795417413775289",
+      "bytes": 870346,
+      "sha256": "7503d04714fb137461bda5c4682ff787bb5256aeff16395251b17f2b7b7aa2e0",
+      "content_type": "image/gif",
+      "updated": "2026-11-23T07:03:33.778000+00:00"
+    },
+    {
+      "path": "animations/gifs/dancing_rabbits/bf05313f213b58f70dde7ec8e68a6dd50ce875d5958b06cd54a829a9267103cb.gif",
+      "category": "animations/gifs",
+      "filename": "bf05313f213b58f70dde7ec8e68a6dd50ce875d5958b06cd54a829a9267103cb.gif",
+      "generation": "1795358341530363",
+      "bytes": 886226,
+      "sha256": "bf05313f213b58f70dde7ec8e68a6dd50ce875d5958b06cd54a829a9267103cb",
+      "content_type": "image/gif",
+      "updated": "2026-11-22T14:39:01.533000+00:00"
+    },
+    {
+      "path": "animations/gifs/dancing_rabbits/dd6d889f118ea71cf701f15165ec9a1c71c84416f4bf48a2f7c4d64b0dc51fb7.gif",
+      "category": "animations/gifs",
+      "filename": "dd6d889f118ea71cf701f15165ec9a1c71c84416f4bf48a2f7c4d64b0dc51fb7.gif",
+      "generation": "1795417418597981",
+      "bytes": 727756,
+      "sha256": "dd6d889f118ea71cf701f15165ec9a1c71c84416f4bf48a2f7c4d64b0dc51fb7",
+      "content_type": "image/gif",
+      "updated": "2026-11-23T07:03:38.600000+00:00"
+    },
+    {
+      "path": "animations/gifs/dancing_rabbits/ef572f218a28f2237643435f4bb8e34a5b6b0c7d4ae60df2c1b5b0ffe8afd3e5.gif",
+      "category": "animations/gifs",
+      "filename": "ef572f218a28f2237643435f4bb8e34a5b6b0c7d4ae60df2c1b5b0ffe8afd3e5.gif",
+      "generation": "1795417416399419",
+      "bytes": 738063,
+      "sha256": "ef572f218a28f2237643435f4bb8e34a5b6b0c7d4ae60df2c1b5b0ffe8afd3e5",
+      "content_type": "image/gif",
+      "updated": "2026-11-23T07:03:36.404000+00:00"
+    },
+    {
+      "path": "animations/gifs/dancing_rabbits/f16793856de1c7d8d6f3599ebeebc8a44999700e6fb57bc6c98bde6f5ac720f5.gif",
+      "category": "animations/gifs",
+      "filename": "f16793856de1c7d8d6f3599ebeebc8a44999700e6fb57bc6c98bde6f5ac720f5.gif",
+      "generation": "1795417417536893",
+      "bytes": 711197,
+      "sha256": "f16793856de1c7d8d6f3599ebeebc8a44999700e6fb57bc6c98bde6f5ac720f5",
+      "content_type": "image/gif",
+      "updated": "2026-11-23T07:03:37.540000+00:00"
+    },
+    {
+      "path": "animations/gifs/dancing_rabbits/fd5e2209eb484e4ca3151afe1cdc31b0717ff698f631ab3b9ab9b87bf7c89eaa.gif",
+      "category": "animations/gifs",
+      "filename": "fd5e2209eb484e4ca3151afe1cdc31b0717ff698f631ab3b9ab9b87bf7c89eaa.gif",
+      "generation": "1795358344224775",
+      "bytes": 944750,
+      "sha256": "fd5e2209eb484e4ca3151afe1cdc31b0717ff698f631ab3b9ab9b87bf7c89eaa",
+      "content_type": "image/gif",
+      "updated": "2026-11-22T14:39:04.227000+00:00"
+    },
+    {
+      "path": "animations/gifs/default/64d625cc27eb17b726e27560cecd6afb2cf18e6dd4f5bab1b51f833b595d078e.gif",
+      "category": "animations/gifs",
+      "filename": "64d625cc27eb17b726e27560cecd6afb2cf18e6dd4f5bab1b51f833b595d078e.gif",
+      "generation": "1795198097678836",
+      "bytes": 1025,
+      "sha256": "64d625cc27eb17b726e27560cecd6afb2cf18e6dd4f5bab1b51f833b595d078e",
+      "content_type": "image/gif",
+      "updated": "2026-11-20T18:08:17.681000+00:00"
+    },
+    {
+      "path": "animations/gifs/mushroom_village_musician/257ac892ceb104c83d88d5be37b35ffbe2082ae5b39643227276177f778be2a3.gif",
+      "category": "animations/gifs",
+      "filename": "257ac892ceb104c83d88d5be37b35ffbe2082ae5b39643227276177f778be2a3.gif",
+      "generation": "1795678918402756",
+      "bytes": 878431,
+      "sha256": "257ac892ceb104c83d88d5be37b35ffbe2082ae5b39643227276177f778be2a3",
+      "content_type": "image/gif",
+      "updated": "2026-11-26T07:41:58.406000+00:00"
+    },
+    {
+      "path": "animations/gifs/mushroom_village_musician/4b4c97e8f0fbf793be0d6fe6da9c7406b353e387f8c133b8d429540806d6167a.gif",
+      "category": "animations/gifs",
+      "filename": "4b4c97e8f0fbf793be0d6fe6da9c7406b353e387f8c133b8d429540806d6167a.gif",
+      "generation": "1795678924819774",
+      "bytes": 946495,
+      "sha256": "4b4c97e8f0fbf793be0d6fe6da9c7406b353e387f8c133b8d429540806d6167a",
+      "content_type": "image/gif",
+      "updated": "2026-11-26T07:42:04.823000+00:00"
+    },
+    {
+      "path": "animations/gifs/mushroom_village_musician/71b7b0017bc637759a46220a4664e78d177fbeacd9707895efc6f91de0113f49.gif",
+      "category": "animations/gifs",
+      "filename": "71b7b0017bc637759a46220a4664e78d177fbeacd9707895efc6f91de0113f49.gif",
+      "generation": "1795678969767917",
+      "bytes": 948347,
+      "sha256": "71b7b0017bc637759a46220a4664e78d177fbeacd9707895efc6f91de0113f49",
+      "content_type": "image/gif",
+      "updated": "2026-11-26T07:42:49.770000+00:00"
+    },
+    {
+      "path": "animations/gifs/mushroom_village_musician/a6b66a1f10faca62db96d651792998beb1247cded9f8d86ea0f798b3090645c4.gif",
+      "category": "animations/gifs",
+      "filename": "a6b66a1f10faca62db96d651792998beb1247cded9f8d86ea0f798b3090645c4.gif",
+      "generation": "1795678919735399",
+      "bytes": 956695,
+      "sha256": "a6b66a1f10faca62db96d651792998beb1247cded9f8d86ea0f798b3090645c4",
+      "content_type": "image/gif",
+      "updated": "2026-11-26T07:41:59.741000+00:00"
+    },
+    {
+      "path": "animations/gifs/mushroom_village_musician/aee38d77d4829039af8b85eda0f3908be51200f3af6dba58f4676e9be79f7494.gif",
+      "category": "animations/gifs",
+      "filename": "aee38d77d4829039af8b85eda0f3908be51200f3af6dba58f4676e9be79f7494.gif",
+      "generation": "1795678971250873",
+      "bytes": 945734,
+      "sha256": "aee38d77d4829039af8b85eda0f3908be51200f3af6dba58f4676e9be79f7494",
+      "content_type": "image/gif",
+      "updated": "2026-11-26T07:42:51.254000+00:00"
+    },
+    {
+      "path": "animations/gifs/mushroom_village_musician/b4a2191a4e5183576bdc559db29f8c95932b5c1e2b3177b14466f247eeeda4bd.gif",
+      "category": "animations/gifs",
+      "filename": "b4a2191a4e5183576bdc559db29f8c95932b5c1e2b3177b14466f247eeeda4bd.gif",
+      "generation": "1795678972860732",
+      "bytes": 957663,
+      "sha256": "b4a2191a4e5183576bdc559db29f8c95932b5c1e2b3177b14466f247eeeda4bd",
+      "content_type": "image/gif",
+      "updated": "2026-11-26T07:42:52.864000+00:00"
+    },
+    {
+      "path": "animations/gifs/mushroom_village_musician/b9d5cbc55c78cdd02991406a8f915562c45664374579a2d92246911b4567f2ca.gif",
+      "category": "animations/gifs",
+      "filename": "b9d5cbc55c78cdd02991406a8f915562c45664374579a2d92246911b4567f2ca.gif",
+      "generation": "1795678921131335",
+      "bytes": 990198,
+      "sha256": "b9d5cbc55c78cdd02991406a8f915562c45664374579a2d92246911b4567f2ca",
+      "content_type": "image/gif",
+      "updated": "2026-11-26T07:42:01.134000+00:00"
+    },
+    {
+      "path": "animations/gifs/mushroom_village_musician/bd01550a958ef005418b5861e225ce4a7c518ed803e1585f266c6e5a1250b59b.gif",
+      "category": "animations/gifs",
+      "filename": "bd01550a958ef005418b5861e225ce4a7c518ed803e1585f266c6e5a1250b59b.gif",
+      "generation": "1795678923557396",
+      "bytes": 1039056,
+      "sha256": "bd01550a958ef005418b5861e225ce4a7c518ed803e1585f266c6e5a1250b59b",
+      "content_type": "image/gif",
+      "updated": "2026-11-26T07:42:03.560000+00:00"
+    },
+    {
+      "path": "animations/gifs/mushroom_village_musician/e51faf62bb882557029025a22f786681e068316bab8438f9924a8c888794cff8.gif",
+      "category": "animations/gifs",
+      "filename": "e51faf62bb882557029025a22f786681e068316bab8438f9924a8c888794cff8.gif",
+      "generation": "1795678974347383",
+      "bytes": 972195,
+      "sha256": "e51faf62bb882557029025a22f786681e068316bab8438f9924a8c888794cff8",
+      "content_type": "image/gif",
+      "updated": "2026-11-26T07:42:54.350000+00:00"
+    },
+    {
+      "path": "animations/gifs/november_1912_a_bakery_in_moabit/2ded5a940040e3df2807f060ff2dbf2dade58f07aec3cfe50db0080f3c5f1998.gif",
+      "category": "animations/gifs",
+      "filename": "2ded5a940040e3df2807f060ff2dbf2dade58f07aec3cfe50db0080f3c5f1998.gif",
+      "generation": "1795166968482944",
+      "bytes": 717838,
+      "sha256": "2ded5a940040e3df2807f060ff2dbf2dade58f07aec3cfe50db0080f3c5f1998",
+      "content_type": "image/gif",
+      "updated": "2026-11-20T09:29:28.488000+00:00"
+    },
+    {
+      "path": "animations/gifs/november_1912_a_bakery_in_moabit/3ad57cd9a5f9752ea22afaf0743e45296062568043d196d9aec7c505f498a6ed.gif",
+      "category": "animations/gifs",
+      "filename": "3ad57cd9a5f9752ea22afaf0743e45296062568043d196d9aec7c505f498a6ed.gif",
+      "generation": "1795161751576068",
+      "bytes": 819587,
+      "sha256": "3ad57cd9a5f9752ea22afaf0743e45296062568043d196d9aec7c505f498a6ed",
+      "content_type": "image/gif",
+      "updated": "2026-11-20T08:02:31.579000+00:00"
+    },
+    {
+      "path": "animations/gifs/november_1912_a_bakery_in_moabit/436d4bbc6c398979fc50881cc67e1feb27b1809d9e4fcd29df95476ca6e4dc3d.gif",
+      "category": "animations/gifs",
+      "filename": "436d4bbc6c398979fc50881cc67e1feb27b1809d9e4fcd29df95476ca6e4dc3d.gif",
+      "generation": "1795166677660280",
+      "bytes": 726533,
+      "sha256": "436d4bbc6c398979fc50881cc67e1feb27b1809d9e4fcd29df95476ca6e4dc3d",
+      "content_type": "image/gif",
+      "updated": "2026-11-20T09:24:37.666000+00:00"
+    },
+    {
+      "path": "animations/gifs/november_1912_a_bakery_in_moabit/8d5e263073fc855482f6ea3417b01a692f68c4cb6b5a2ece43910dbc50226846.gif",
+      "category": "animations/gifs",
+      "filename": "8d5e263073fc855482f6ea3417b01a692f68c4cb6b5a2ece43910dbc50226846.gif",
+      "generation": "1795166926612838",
+      "bytes": 760390,
+      "sha256": "8d5e263073fc855482f6ea3417b01a692f68c4cb6b5a2ece43910dbc50226846",
+      "content_type": "image/gif",
+      "updated": "2026-11-20T09:28:46.616000+00:00"
+    },
+    {
+      "path": "animations/gifs/november_1912_a_bakery_in_moabit/c39f22890b68564b4ad10887e07f490ac9e604099e6c3133f33ce18a3d47d8b0.gif",
+      "category": "animations/gifs",
+      "filename": "c39f22890b68564b4ad10887e07f490ac9e604099e6c3133f33ce18a3d47d8b0.gif",
+      "generation": "1795161865339273",
+      "bytes": 778265,
+      "sha256": "c39f22890b68564b4ad10887e07f490ac9e604099e6c3133f33ce18a3d47d8b0",
+      "content_type": "image/gif",
+      "updated": "2026-11-20T08:04:25.343000+00:00"
+    },
+    {
+      "path": "animations/gifs/november_1912_a_bakery_in_moabit/c959d916db2811944ddceebc597410c12326508f7910f5755e04764f5b517b85.gif",
+      "category": "animations/gifs",
+      "filename": "c959d916db2811944ddceebc597410c12326508f7910f5755e04764f5b517b85.gif",
+      "generation": "1795167032283200",
+      "bytes": 820494,
+      "sha256": "c959d916db2811944ddceebc597410c12326508f7910f5755e04764f5b517b85",
+      "content_type": "image/gif",
+      "updated": "2026-11-20T09:30:32.287000+00:00"
+    },
+    {
+      "path": "animations/gifs/november_1912_a_bakery_in_moabit/d5a7febdf8ceecc0b7bfba5edcffdb2567e212b2c0d89e7c85f13ccd15fcfeaa.gif",
+      "category": "animations/gifs",
+      "filename": "d5a7febdf8ceecc0b7bfba5edcffdb2567e212b2c0d89e7c85f13ccd15fcfeaa.gif",
+      "generation": "1795179288194038",
+      "bytes": 646429,
+      "sha256": "d5a7febdf8ceecc0b7bfba5edcffdb2567e212b2c0d89e7c85f13ccd15fcfeaa",
+      "content_type": "image/gif",
+      "updated": "2026-11-20T12:54:48.198000+00:00"
+    },
+    {
+      "path": "animations/gifs/november_1912_a_bakery_in_moabit/df4dcca9c44920d7361c0ea9e39a44945eb519e2ec29496151ed7e89ba705fa3.gif",
+      "category": "animations/gifs",
+      "filename": "df4dcca9c44920d7361c0ea9e39a44945eb519e2ec29496151ed7e89ba705fa3.gif",
+      "generation": "1795166774380533",
+      "bytes": 842437,
+      "sha256": "df4dcca9c44920d7361c0ea9e39a44945eb519e2ec29496151ed7e89ba705fa3",
+      "content_type": "image/gif",
+      "updated": "2026-11-20T09:26:14.385000+00:00"
+    },
+    {
+      "path": "animations/gifs/november_1912_a_bakery_in_moabit/fbaf51751484552e2ed935dee6ae2cc558c75f22c51121882f0c1a7e52477b02.gif",
+      "category": "animations/gifs",
+      "filename": "fbaf51751484552e2ed935dee6ae2cc558c75f22c51121882f0c1a7e52477b02.gif",
+      "generation": "1795179353541437",
+      "bytes": 692811,
+      "sha256": "fbaf51751484552e2ed935dee6ae2cc558c75f22c51121882f0c1a7e52477b02",
+      "content_type": "image/gif",
+      "updated": "2026-11-20T12:55:53.546000+00:00"
+    },
+    {
+      "path": "animations/gifs/orsi_in_november/0132004dad99d48572b208aae51fdbf9165c48d0e632fcc4e8d1180b9c02ac95.gif",
+      "category": "animations/gifs",
+      "filename": "0132004dad99d48572b208aae51fdbf9165c48d0e632fcc4e8d1180b9c02ac95.gif",
+      "generation": "1795685657021174",
+      "bytes": 851566,
+      "sha256": "0132004dad99d48572b208aae51fdbf9165c48d0e632fcc4e8d1180b9c02ac95",
+      "content_type": "image/gif",
+      "updated": "2026-11-26T09:34:17.025000+00:00"
+    },
+    {
+      "path": "animations/gifs/orsi_in_november/12a2f497f8a6653f2f3fbdaf20de4bec95b599ab3f3823f693260e8fcd0005c4.gif",
+      "category": "animations/gifs",
+      "filename": "12a2f497f8a6653f2f3fbdaf20de4bec95b599ab3f3823f693260e8fcd0005c4.gif",
+      "generation": "1795727914207892",
+      "bytes": 635955,
+      "sha256": "12a2f497f8a6653f2f3fbdaf20de4bec95b599ab3f3823f693260e8fcd0005c4",
+      "content_type": "image/gif",
+      "updated": "2026-11-26T21:18:34.211000+00:00"
+    },
+    {
+      "path": "animations/gifs/orsi_in_november/13829834768e191e174cf71ed8dd3cc53940e9ef7ca14de03ab885d7200a1eff.gif",
+      "category": "animations/gifs",
+      "filename": "13829834768e191e174cf71ed8dd3cc53940e9ef7ca14de03ab885d7200a1eff.gif",
+      "generation": "1795727911923984",
+      "bytes": 602499,
+      "sha256": "13829834768e191e174cf71ed8dd3cc53940e9ef7ca14de03ab885d7200a1eff",
+      "content_type": "image/gif",
+      "updated": "2026-11-26T21:18:31.927000+00:00"
+    },
+    {
+      "path": "animations/gifs/orsi_in_november/15081429098fa06fbed584b2dfc5f275fd6ccb336f7bead5d3b21aa128fabcd1.gif",
+      "category": "animations/gifs",
+      "filename": "15081429098fa06fbed584b2dfc5f275fd6ccb336f7bead5d3b21aa128fabcd1.gif",
+      "generation": "1795727396132498",
+      "bytes": 739971,
+      "sha256": "15081429098fa06fbed584b2dfc5f275fd6ccb336f7bead5d3b21aa128fabcd1",
+      "content_type": "image/gif",
+      "updated": "2026-11-26T21:09:56.138000+00:00"
+    },
+    {
+      "path": "animations/gifs/orsi_in_november/1522985841a76110e2cf11a831b1def3bd2b926e745d6a116129dea0b02e4321.gif",
+      "category": "animations/gifs",
+      "filename": "1522985841a76110e2cf11a831b1def3bd2b926e745d6a116129dea0b02e4321.gif",
+      "generation": "1795727386681422",
+      "bytes": 701290,
+      "sha256": "1522985841a76110e2cf11a831b1def3bd2b926e745d6a116129dea0b02e4321",
+      "content_type": "image/gif",
+      "updated": "2026-11-26T21:09:46.687000+00:00"
+    },
+    {
+      "path": "animations/gifs/orsi_in_november/1d0872b730e5f0eca859458f46d77a837cdc09b7f45207136b66e94c2b75a478.gif",
+      "category": "animations/gifs",
+      "filename": "1d0872b730e5f0eca859458f46d77a837cdc09b7f45207136b66e94c2b75a478.gif",
+      "generation": "1795685653098692",
+      "bytes": 647829,
+      "sha256": "1d0872b730e5f0eca859458f46d77a837cdc09b7f45207136b66e94c2b75a478",
+      "content_type": "image/gif",
+      "updated": "2026-11-26T09:34:13.101000+00:00"
+    },
+    {
+      "path": "animations/gifs/orsi_in_november/26fce7b4c5c165bd8863d869c062da801a8c0459263075fbd3f303214f53b1f7.gif",
+      "category": "animations/gifs",
+      "filename": "26fce7b4c5c165bd8863d869c062da801a8c0459263075fbd3f303214f53b1f7.gif",
+      "generation": "1795685654391725",
+      "bytes": 603348,
+      "sha256": "26fce7b4c5c165bd8863d869c062da801a8c0459263075fbd3f303214f53b1f7",
+      "content_type": "image/gif",
+      "updated": "2026-11-26T09:34:14.396000+00:00"
+    },
+    {
+      "path": "animations/gifs/orsi_in_november/3144bf6f592d2abfa2e146fc879ebeceec22ca21d3ee279007426acd93ab6462.gif",
+      "category": "animations/gifs",
+      "filename": "3144bf6f592d2abfa2e146fc879ebeceec22ca21d3ee279007426acd93ab6462.gif",
+      "generation": "1795727383437920",
+      "bytes": 737639,
+      "sha256": "3144bf6f592d2abfa2e146fc879ebeceec22ca21d3ee279007426acd93ab6462",
+      "content_type": "image/gif",
+      "updated": "2026-11-26T21:09:43.441000+00:00"
+    },
+    {
+      "path": "animations/gifs/orsi_in_november/5b410d9c8f4f68040a4dfd2933691d134c8356c9b466d6cd33a20f6aabe842b7.gif",
+      "category": "animations/gifs",
+      "filename": "5b410d9c8f4f68040a4dfd2933691d134c8356c9b466d6cd33a20f6aabe842b7.gif",
+      "generation": "1795727910739030",
+      "bytes": 677540,
+      "sha256": "5b410d9c8f4f68040a4dfd2933691d134c8356c9b466d6cd33a20f6aabe842b7",
+      "content_type": "image/gif",
+      "updated": "2026-11-26T21:18:30.743000+00:00"
+    },
+    {
+      "path": "animations/gifs/orsi_in_november/6dfc4f540e8375c1d93ddca76915e086deeccf9908c9206a800245dc31779f44.gif",
+      "category": "animations/gifs",
+      "filename": "6dfc4f540e8375c1d93ddca76915e086deeccf9908c9206a800245dc31779f44.gif",
+      "generation": "1795727380980429",
+      "bytes": 830994,
+      "sha256": "6dfc4f540e8375c1d93ddca76915e086deeccf9908c9206a800245dc31779f44",
+      "content_type": "image/gif",
+      "updated": "2026-11-26T21:09:40.984000+00:00"
+    },
+    {
+      "path": "animations/gifs/orsi_in_november/7ac5470f7e869abc6354a2a251ed905acf6c0a40299c5544cedd2f7394e0f7cd.gif",
+      "category": "animations/gifs",
+      "filename": "7ac5470f7e869abc6354a2a251ed905acf6c0a40299c5544cedd2f7394e0f7cd.gif",
+      "generation": "1795685655742896",
+      "bytes": 624530,
+      "sha256": "7ac5470f7e869abc6354a2a251ed905acf6c0a40299c5544cedd2f7394e0f7cd",
+      "content_type": "image/gif",
+      "updated": "2026-11-26T09:34:15.747000+00:00"
+    },
+    {
+      "path": "animations/gifs/orsi_in_november/83f6ff4b01668ab7d7a3c472b00d08d36af758881c77f9e86e3baf084be71431.gif",
+      "category": "animations/gifs",
+      "filename": "83f6ff4b01668ab7d7a3c472b00d08d36af758881c77f9e86e3baf084be71431.gif",
+      "generation": "1795685651654437",
+      "bytes": 559279,
+      "sha256": "83f6ff4b01668ab7d7a3c472b00d08d36af758881c77f9e86e3baf084be71431",
+      "content_type": "image/gif",
+      "updated": "2026-11-26T09:34:11.657000+00:00"
+    },
+    {
+      "path": "animations/gifs/orsi_in_november/932d865013f64a65c7d76a9a6fea3a440091fe7ada442bba2b83a3a93375df07.gif",
+      "category": "animations/gifs",
+      "filename": "932d865013f64a65c7d76a9a6fea3a440091fe7ada442bba2b83a3a93375df07.gif",
+      "generation": "1795727913071172",
+      "bytes": 608438,
+      "sha256": "932d865013f64a65c7d76a9a6fea3a440091fe7ada442bba2b83a3a93375df07",
+      "content_type": "image/gif",
+      "updated": "2026-11-26T21:18:33.075000+00:00"
+    },
+    {
+      "path": "animations/gifs/orsi_in_november/9d43305fa53fa71fc091c6d55c53e390790b601f412159a8a2f3f10c9503cd99.gif",
+      "category": "animations/gifs",
+      "filename": "9d43305fa53fa71fc091c6d55c53e390790b601f412159a8a2f3f10c9503cd99.gif",
+      "generation": "1795685677738135",
+      "bytes": 860182,
+      "sha256": "9d43305fa53fa71fc091c6d55c53e390790b601f412159a8a2f3f10c9503cd99",
+      "content_type": "image/gif",
+      "updated": "2026-11-26T09:34:37.741000+00:00"
+    },
+    {
+      "path": "animations/gifs/orsi_in_november/c8c02645788bf7b8d4af884c079764b96731185778f89a2c443ea97568c0f69e.gif",
+      "category": "animations/gifs",
+      "filename": "c8c02645788bf7b8d4af884c079764b96731185778f89a2c443ea97568c0f69e.gif",
+      "generation": "1795727909561900",
+      "bytes": 636776,
+      "sha256": "c8c02645788bf7b8d4af884c079764b96731185778f89a2c443ea97568c0f69e",
+      "content_type": "image/gif",
+      "updated": "2026-11-26T21:18:29.566000+00:00"
+    },
+    {
+      "path": "animations/gifs/orsi_in_november/cc7e79170ce0c5f73241b212b5c741a180070bf2b290e0b8801d08c450a82c4c.gif",
+      "category": "animations/gifs",
+      "filename": "cc7e79170ce0c5f73241b212b5c741a180070bf2b290e0b8801d08c450a82c4c.gif",
+      "generation": "1795727922033554",
+      "bytes": 750879,
+      "sha256": "cc7e79170ce0c5f73241b212b5c741a180070bf2b290e0b8801d08c450a82c4c",
+      "content_type": "image/gif",
+      "updated": "2026-11-26T21:18:42.036000+00:00"
+    },
+    {
+      "path": "animations/gifs/orsi_in_november/cf6fc74a740cfc2191a1f210e6591bd8214dfe638d77615dbb9bf703245b3da3.gif",
+      "category": "animations/gifs",
+      "filename": "cf6fc74a740cfc2191a1f210e6591bd8214dfe638d77615dbb9bf703245b3da3.gif",
+      "generation": "1795727382217322",
+      "bytes": 456215,
+      "sha256": "cf6fc74a740cfc2191a1f210e6591bd8214dfe638d77615dbb9bf703245b3da3",
+      "content_type": "image/gif",
+      "updated": "2026-11-26T21:09:42.220000+00:00"
+    },
+    {
+      "path": "animations/gifs/orsi_in_november/dad4215687a52300427678ffdf856809efb61d18d894f1c83f76bca220042a97.gif",
+      "category": "animations/gifs",
+      "filename": "dad4215687a52300427678ffdf856809efb61d18d894f1c83f76bca220042a97.gif",
+      "generation": "1795685676433479",
+      "bytes": 761350,
+      "sha256": "dad4215687a52300427678ffdf856809efb61d18d894f1c83f76bca220042a97",
+      "content_type": "image/gif",
+      "updated": "2026-11-26T09:34:36.436000+00:00"
+    },
+    {
+      "path": "animations/gifs/orsi_in_november/fc28aa8249203115e2bfa9ef6d80786536ec021be8cd057ccada3f1cc00c35c4.gif",
+      "category": "animations/gifs",
+      "filename": "fc28aa8249203115e2bfa9ef6d80786536ec021be8cd057ccada3f1cc00c35c4.gif",
+      "generation": "1795727384607748",
+      "bytes": 338362,
+      "sha256": "fc28aa8249203115e2bfa9ef6d80786536ec021be8cd057ccada3f1cc00c35c4",
+      "content_type": "image/gif",
+      "updated": "2026-11-26T21:09:44.611000+00:00"
+    },
+    {
+      "path": "animations/mp4/butter_bread/69a42dae43aa3f04139c58719ee3f15ec32a25c3926ef85b13d37b5d00403334.mp4",
+      "category": "animations/mp4",
+      "filename": "69a42dae43aa3f04139c58719ee3f15ec32a25c3926ef85b13d37b5d00403334.mp4",
+      "generation": "1795249262413736",
+      "bytes": 341744,
+      "sha256": "69a42dae43aa3f04139c58719ee3f15ec32a25c3926ef85b13d37b5d00403334",
+      "content_type": "video/mp4",
+      "updated": "2026-11-21T08:21:02.418000+00:00"
+    },
+    {
+      "path": "images/covers/cover_uploads/0a80f2c40048cc25ae06771095495f2e6d2cb1bfb5b9ac1bd924d4077da88d1a.png",
+      "category": "images/covers",
+      "filename": "0a80f2c40048cc25ae06771095495f2e6d2cb1bfb5b9ac1bd924d4077da88d1a.png",
+      "generation": "1795762710724933",
+      "bytes": 3059453,
+      "sha256": "0a80f2c40048cc25ae06771095495f2e6d2cb1bfb5b9ac1bd924d4077da88d1a",
+      "content_type": "image/png",
+      "updated": "2026-11-27T06:58:30.729000+00:00"
+    },
+    {
+      "path": "images/covers/cover_uploads/a8c4e4bc71305ce9e0c9d4fd1d2746eb2184dd267af1caa65ada9b1a0b3b3e1f.png",
+      "category": "images/covers",
+      "filename": "a8c4e4bc71305ce9e0c9d4fd1d2746eb2184dd267af1caa65ada9b1a0b3b3e1f.png",
+      "generation": "1795636775991057",
+      "bytes": 2754762,
+      "sha256": "a8c4e4bc71305ce9e0c9d4fd1d2746eb2184dd267af1caa65ada9b1a0b3b3e1f",
+      "content_type": "image/png",
+      "updated": "2026-11-25T19:59:35.995000+00:00"
+    },
+    {
+      "path": "images/sprite_sheets/butter_bread/0298076b9d6710235096ce8cdf25c7209075c28bed6e8c1c34b623b289c7ad49.png",
+      "category": "images/sprite_sheets",
+      "filename": "0298076b9d6710235096ce8cdf25c7209075c28bed6e8c1c34b623b289c7ad49.png",
+      "generation": "1795194954366929",
+      "bytes": 3050385,
+      "sha256": "0298076b9d6710235096ce8cdf25c7209075c28bed6e8c1c34b623b289c7ad49",
+      "content_type": "image/png",
+      "updated": "2026-11-20T17:15:54.371000+00:00"
+    },
+    {
+      "path": "images/sprite_sheets/butter_bread/104d6b5a1a9cddd45ebeafc91a313c9b0faf73560116d78409bc7a488fa4f42d.png",
+      "category": "images/sprite_sheets",
+      "filename": "104d6b5a1a9cddd45ebeafc91a313c9b0faf73560116d78409bc7a488fa4f42d.png",
+      "generation": "1795249262250525",
+      "bytes": 3084024,
+      "sha256": "104d6b5a1a9cddd45ebeafc91a313c9b0faf73560116d78409bc7a488fa4f42d",
+      "content_type": "image/png",
+      "updated": "2026-11-21T08:21:02.254000+00:00"
+    },
+    {
+      "path": "images/sprite_sheets/butter_bread/153bc83ab3ea2dc3ba2ebc0e43ecebe966468c034a77a7e80bb3454d8d6e8a01.png",
+      "category": "images/sprite_sheets",
+      "filename": "153bc83ab3ea2dc3ba2ebc0e43ecebe966468c034a77a7e80bb3454d8d6e8a01.png",
+      "generation": "1795198523487595",
+      "bytes": 3848010,
+      "sha256": "153bc83ab3ea2dc3ba2ebc0e43ecebe966468c034a77a7e80bb3454d8d6e8a01",
+      "content_type": "image/png",
+      "updated": "2026-11-20T18:15:23.490000+00:00"
+    },
+    {
+      "path": "images/sprite_sheets/butter_bread/1d113d7064b05ba149af9ccc91244b5003c328839b8eec7818690e041f1a6910.png",
+      "category": "images/sprite_sheets",
+      "filename": "1d113d7064b05ba149af9ccc91244b5003c328839b8eec7818690e041f1a6910.png",
+      "generation": "1795249261976801",
+      "bytes": 2903103,
+      "sha256": "1d113d7064b05ba149af9ccc91244b5003c328839b8eec7818690e041f1a6910",
+      "content_type": "image/png",
+      "updated": "2026-11-21T08:21:01.991000+00:00"
+    },
+    {
+      "path": "images/sprite_sheets/butter_bread/23a86ec7a388b105f86af28330aee109d4473dd2d2799d42ba84fe299f67957a.png",
+      "category": "images/sprite_sheets",
+      "filename": "23a86ec7a388b105f86af28330aee109d4473dd2d2799d42ba84fe299f67957a.png",
+      "generation": "1795198523203626",
+      "bytes": 3691599,
+      "sha256": "23a86ec7a388b105f86af28330aee109d4473dd2d2799d42ba84fe299f67957a",
+      "content_type": "image/png",
+      "updated": "2026-11-20T18:15:23.206000+00:00"
+    },
+    {
+      "path": "images/sprite_sheets/butter_bread/96df08fec3d5809d42a1236f37b1de584eab349588fa7215aea2a655a99b7fe0.png",
+      "category": "images/sprite_sheets",
+      "filename": "96df08fec3d5809d42a1236f37b1de584eab349588fa7215aea2a655a99b7fe0.png",
+      "generation": "1795198523787773",
+      "bytes": 3863674,
+      "sha256": "96df08fec3d5809d42a1236f37b1de584eab349588fa7215aea2a655a99b7fe0",
+      "content_type": "image/png",
+      "updated": "2026-11-20T18:15:23.790000+00:00"
+    },
+    {
+      "path": "images/sprite_sheets/butter_bread/c3e5f690824138a5ca632373fb7462712f63ffca821d834c42c6b354af3bad38.png",
+      "category": "images/sprite_sheets",
+      "filename": "c3e5f690824138a5ca632373fb7462712f63ffca821d834c42c6b354af3bad38.png",
+      "generation": "1795198470380347",
+      "bytes": 3378772,
+      "sha256": "c3e5f690824138a5ca632373fb7462712f63ffca821d834c42c6b354af3bad38",
+      "content_type": "image/png",
+      "updated": "2026-11-20T18:14:30.384000+00:00"
+    },
+    {
+      "path": "images/sprite_sheets/butter_bread/d6627c1b2b4ec483678f33789ebfd3019eee3904c23982a6e5dbe523f04c06b5.png",
+      "category": "images/sprite_sheets",
+      "filename": "d6627c1b2b4ec483678f33789ebfd3019eee3904c23982a6e5dbe523f04c06b5.png",
+      "generation": "1795198470529194",
+      "bytes": 3624843,
+      "sha256": "d6627c1b2b4ec483678f33789ebfd3019eee3904c23982a6e5dbe523f04c06b5",
+      "content_type": "image/png",
+      "updated": "2026-11-20T18:14:30.532000+00:00"
+    },
+    {
+      "path": "images/sprite_sheets/butter_bread/d984a9eab1595dc2b4640fd612ee401de406848951f4b0e87b43b32d4295a3bd.png",
+      "category": "images/sprite_sheets",
+      "filename": "d984a9eab1595dc2b4640fd612ee401de406848951f4b0e87b43b32d4295a3bd.png",
+      "generation": "1795198522930041",
+      "bytes": 3737173,
+      "sha256": "d984a9eab1595dc2b4640fd612ee401de406848951f4b0e87b43b32d4295a3bd",
+      "content_type": "image/png",
+      "updated": "2026-11-20T18:15:22.934000+00:00"
+    },
+    {
+      "path": "images/sprite_sheets/dancing_rabbits/2959c90b6b0e12e25cddf16cbfd52c7c0171c5ef46b7a2272651355677f2ea48.png",
+      "category": "images/sprite_sheets",
+      "filename": "2959c90b6b0e12e25cddf16cbfd52c7c0171c5ef46b7a2272651355677f2ea48.png",
+      "generation": "1795358341790748",
+      "bytes": 3562572,
+      "sha256": "2959c90b6b0e12e25cddf16cbfd52c7c0171c5ef46b7a2272651355677f2ea48",
+      "content_type": "image/png",
+      "updated": "2026-11-22T14:39:01.794000+00:00"
+    },
+    {
+      "path": "images/sprite_sheets/dancing_rabbits/30db2d44ddf987361af693e6ae8a72d469ccb13a5d63e511702843d58a13ecf1.png",
+      "category": "images/sprite_sheets",
+      "filename": "30db2d44ddf987361af693e6ae8a72d469ccb13a5d63e511702843d58a13ecf1.png",
+      "generation": "1795358345986267",
+      "bytes": 3465947,
+      "sha256": "30db2d44ddf987361af693e6ae8a72d469ccb13a5d63e511702843d58a13ecf1",
+      "content_type": "image/png",
+      "updated": "2026-11-22T14:39:05.989000+00:00"
+    },
+    {
+      "path": "images/sprite_sheets/dancing_rabbits/3413e8f8303822396319b0cd61a05ec7d1b0bc003587f3b568f6a38cd531b062.png",
+      "category": "images/sprite_sheets",
+      "filename": "3413e8f8303822396319b0cd61a05ec7d1b0bc003587f3b568f6a38cd531b062.png",
+      "generation": "1795417415314004",
+      "bytes": 3253073,
+      "sha256": "3413e8f8303822396319b0cd61a05ec7d1b0bc003587f3b568f6a38cd531b062",
+      "content_type": "image/png",
+      "updated": "2026-11-23T07:03:35.319000+00:00"
+    },
+    {
+      "path": "images/sprite_sheets/dancing_rabbits/5d16077f26b3c6907215429d271b763577bc5bdb18912a47cef19177a68dddcd.png",
+      "category": "images/sprite_sheets",
+      "filename": "5d16077f26b3c6907215429d271b763577bc5bdb18912a47cef19177a68dddcd.png",
+      "generation": "1795358349131359",
+      "bytes": 3744262,
+      "sha256": "5d16077f26b3c6907215429d271b763577bc5bdb18912a47cef19177a68dddcd",
+      "content_type": "image/png",
+      "updated": "2026-11-22T14:39:09.134000+00:00"
+    },
+    {
+      "path": "images/sprite_sheets/dancing_rabbits/5dc398c15bc487e14ea1976ee5bab526b809c32ac171e58a8dcbb12a1ce23090.png",
+      "category": "images/sprite_sheets",
+      "filename": "5dc398c15bc487e14ea1976ee5bab526b809c32ac171e58a8dcbb12a1ce23090.png",
+      "generation": "1795417417736471",
+      "bytes": 3296218,
+      "sha256": "5dc398c15bc487e14ea1976ee5bab526b809c32ac171e58a8dcbb12a1ce23090",
+      "content_type": "image/png",
+      "updated": "2026-11-23T07:03:37.739000+00:00"
+    },
+    {
+      "path": "images/sprite_sheets/dancing_rabbits/635ef492e5a01a6f8fc5e1563052683ab75b8f64863592eae5f8d771d6b27a3f.png",
+      "category": "images/sprite_sheets",
+      "filename": "635ef492e5a01a6f8fc5e1563052683ab75b8f64863592eae5f8d771d6b27a3f.png",
+      "generation": "1795417414068191",
+      "bytes": 3935627,
+      "sha256": "635ef492e5a01a6f8fc5e1563052683ab75b8f64863592eae5f8d771d6b27a3f",
+      "content_type": "image/png",
+      "updated": "2026-11-23T07:03:34.071000+00:00"
+    },
+    {
+      "path": "images/sprite_sheets/dancing_rabbits/701b7ac871c0f23eb9f059777b0d1dac4a0ef7de1da6576b661635727b39443f.png",
+      "category": "images/sprite_sheets",
+      "filename": "701b7ac871c0f23eb9f059777b0d1dac4a0ef7de1da6576b661635727b39443f.png",
+      "generation": "1795417418844061",
+      "bytes": 3511294,
+      "sha256": "701b7ac871c0f23eb9f059777b0d1dac4a0ef7de1da6576b661635727b39443f",
+      "content_type": "image/png",
+      "updated": "2026-11-23T07:03:38.848000+00:00"
+    },
+    {
+      "path": "images/sprite_sheets/dancing_rabbits/a98c0681baf88821ac9631c1d46fde2fe2a28e61474b14f5c449ada140edbba0.png",
+      "category": "images/sprite_sheets",
+      "filename": "a98c0681baf88821ac9631c1d46fde2fe2a28e61474b14f5c449ada140edbba0.png",
+      "generation": "1795358347268075",
+      "bytes": 3990085,
+      "sha256": "a98c0681baf88821ac9631c1d46fde2fe2a28e61474b14f5c449ada140edbba0",
+      "content_type": "image/png",
+      "updated": "2026-11-22T14:39:07.271000+00:00"
+    },
+    {
+      "path": "images/sprite_sheets/dancing_rabbits/af6f6a89d94e3d7f03b68fab10b8542c66c965221d1dad61428384ed48f327ed.png",
+      "category": "images/sprite_sheets",
+      "filename": "af6f6a89d94e3d7f03b68fab10b8542c66c965221d1dad61428384ed48f327ed.png",
+      "generation": "1795358344717843",
+      "bytes": 3809078,
+      "sha256": "af6f6a89d94e3d7f03b68fab10b8542c66c965221d1dad61428384ed48f327ed",
+      "content_type": "image/png",
+      "updated": "2026-11-22T14:39:04.721000+00:00"
+    },
+    {
+      "path": "images/sprite_sheets/dancing_rabbits/e5e2e890e0386631433c86dfcd409bb43c82169324b4355de5de128263875a13.png",
+      "category": "images/sprite_sheets",
+      "filename": "e5e2e890e0386631433c86dfcd409bb43c82169324b4355de5de128263875a13.png",
+      "generation": "1795358340507078",
+      "bytes": 3759802,
+      "sha256": "e5e2e890e0386631433c86dfcd409bb43c82169324b4355de5de128263875a13",
+      "content_type": "image/png",
+      "updated": "2026-11-22T14:39:00.509000+00:00"
+    },
+    {
+      "path": "images/sprite_sheets/dancing_rabbits/f00271bb327c09d548cbec5b7500a304a69c011a128f93685cf0b1bf23c8c678.png",
+      "category": "images/sprite_sheets",
+      "filename": "f00271bb327c09d548cbec5b7500a304a69c011a128f93685cf0b1bf23c8c678.png",
+      "generation": "1795358343183170",
+      "bytes": 3597738,
+      "sha256": "f00271bb327c09d548cbec5b7500a304a69c011a128f93685cf0b1bf23c8c678",
+      "content_type": "image/png",
+      "updated": "2026-11-22T14:39:03.185000+00:00"
+    },
+    {
+      "path": "images/sprite_sheets/dancing_rabbits/f027bb871264064489fd2b066bfed8559eeb0b67331c8620ded765805fe5315c.png",
+      "category": "images/sprite_sheets",
+      "filename": "f027bb871264064489fd2b066bfed8559eeb0b67331c8620ded765805fe5315c.png",
+      "generation": "1795417416644852",
+      "bytes": 3355298,
+      "sha256": "f027bb871264064489fd2b066bfed8559eeb0b67331c8620ded765805fe5315c",
+      "content_type": "image/png",
+      "updated": "2026-11-23T07:03:36.649000+00:00"
+    },
+    {
+      "path": "images/sprite_sheets/default/51660449e6804658ac19a738826e8638da7bd105acd5518bb2587f36c56d9bee.png",
+      "category": "images/sprite_sheets",
+      "filename": "51660449e6804658ac19a738826e8638da7bd105acd5518bb2587f36c56d9bee.png",
+      "generation": "1795198097839192",
+      "bytes": 201,
+      "sha256": "51660449e6804658ac19a738826e8638da7bd105acd5518bb2587f36c56d9bee",
+      "content_type": "image/png",
+      "updated": "2026-11-20T18:08:17.842000+00:00"
+    },
+    {
+      "path": "images/sprite_sheets/mushroom_village_musician/268b0036110f209323e2af47c0680ab01aae8b352b77e22b77c14209e765393e.png",
+      "category": "images/sprite_sheets",
+      "filename": "268b0036110f209323e2af47c0680ab01aae8b352b77e22b77c14209e765393e.png",
+      "generation": "1795678925091492",
+      "bytes": 4392080,
+      "sha256": "268b0036110f209323e2af47c0680ab01aae8b352b77e22b77c14209e765393e",
+      "content_type": "image/png",
+      "updated": "2026-11-26T07:42:05.094000+00:00"
+    },
+    {
+      "path": "images/sprite_sheets/mushroom_village_musician/320e587144a4b3bb411326fa710eb625d45c7bd1ffda25a10516a587499ea702.png",
+      "category": "images/sprite_sheets",
+      "filename": "320e587144a4b3bb411326fa710eb625d45c7bd1ffda25a10516a587499ea702.png",
+      "generation": "1795678919982583",
+      "bytes": 3777716,
+      "sha256": "320e587144a4b3bb411326fa710eb625d45c7bd1ffda25a10516a587499ea702",
+      "content_type": "image/png",
+      "updated": "2026-11-26T07:41:59.986000+00:00"
+    },
+    {
+      "path": "images/sprite_sheets/mushroom_village_musician/52644c4a9856bec7fcb1cfd5a8eaf29a04c29d282f9f86f8a91ec14e929a084f.png",
+      "category": "images/sprite_sheets",
+      "filename": "52644c4a9856bec7fcb1cfd5a8eaf29a04c29d282f9f86f8a91ec14e929a084f.png",
+      "generation": "1795678921498283",
+      "bytes": 3826129,
+      "sha256": "52644c4a9856bec7fcb1cfd5a8eaf29a04c29d282f9f86f8a91ec14e929a084f",
+      "content_type": "image/png",
+      "updated": "2026-11-26T07:42:01.501000+00:00"
+    },
+    {
+      "path": "images/sprite_sheets/mushroom_village_musician/72282ca09ac0d0cf83ee475ac1f7c54212a6fcf736894128f06af05e48620e4d.png",
+      "category": "images/sprite_sheets",
+      "filename": "72282ca09ac0d0cf83ee475ac1f7c54212a6fcf736894128f06af05e48620e4d.png",
+      "generation": "1795678974614908",
+      "bytes": 3821714,
+      "sha256": "72282ca09ac0d0cf83ee475ac1f7c54212a6fcf736894128f06af05e48620e4d",
+      "content_type": "image/png",
+      "updated": "2026-11-26T07:42:54.617000+00:00"
+    },
+    {
+      "path": "images/sprite_sheets/mushroom_village_musician/7c4e75f0ed6e94be301398fb88db938e86b7cafc6633a620a53a0ac29efdb93a.png",
+      "category": "images/sprite_sheets",
+      "filename": "7c4e75f0ed6e94be301398fb88db938e86b7cafc6633a620a53a0ac29efdb93a.png",
+      "generation": "1795678973123639",
+      "bytes": 3711533,
+      "sha256": "7c4e75f0ed6e94be301398fb88db938e86b7cafc6633a620a53a0ac29efdb93a",
+      "content_type": "image/png",
+      "updated": "2026-11-26T07:42:53.126000+00:00"
+    },
+    {
+      "path": "images/sprite_sheets/mushroom_village_musician/8a3230a949d21afafc30e7a0bf743281101bf4b0de7df46ae7a82092d8a338ca.png",
+      "category": "images/sprite_sheets",
+      "filename": "8a3230a949d21afafc30e7a0bf743281101bf4b0de7df46ae7a82092d8a338ca.png",
+      "generation": "1795678971511747",
+      "bytes": 4448986,
+      "sha256": "8a3230a949d21afafc30e7a0bf743281101bf4b0de7df46ae7a82092d8a338ca",
+      "content_type": "image/png",
+      "updated": "2026-11-26T07:42:51.515000+00:00"
+    },
+    {
+      "path": "images/sprite_sheets/mushroom_village_musician/bf37337a89f971d25dd34111b9487a666ed6e1383f3da439ba0cf08bb3ca88e1.png",
+      "category": "images/sprite_sheets",
+      "filename": "bf37337a89f971d25dd34111b9487a666ed6e1383f3da439ba0cf08bb3ca88e1.png",
+      "generation": "1795678923805877",
+      "bytes": 3910710,
+      "sha256": "bf37337a89f971d25dd34111b9487a666ed6e1383f3da439ba0cf08bb3ca88e1",
+      "content_type": "image/png",
+      "updated": "2026-11-26T07:42:03.808000+00:00"
+    },
+    {
+      "path": "images/sprite_sheets/mushroom_village_musician/c624ab9ef5148dd99b21301aa213b9760a7b1725d1a915cd6ddbc83df39e997c.png",
+      "category": "images/sprite_sheets",
+      "filename": "c624ab9ef5148dd99b21301aa213b9760a7b1725d1a915cd6ddbc83df39e997c.png",
+      "generation": "1795678918677722",
+      "bytes": 3597117,
+      "sha256": "c624ab9ef5148dd99b21301aa213b9760a7b1725d1a915cd6ddbc83df39e997c",
+      "content_type": "image/png",
+      "updated": "2026-11-26T07:41:58.681000+00:00"
+    },
+    {
+      "path": "images/sprite_sheets/mushroom_village_musician/cdb3439ef87d2b8e412f75f311aeebf293173a4c18bc00b85160377cc99d8012.png",
+      "category": "images/sprite_sheets",
+      "filename": "cdb3439ef87d2b8e412f75f311aeebf293173a4c18bc00b85160377cc99d8012.png",
+      "generation": "1795678970030874",
+      "bytes": 3721732,
+      "sha256": "cdb3439ef87d2b8e412f75f311aeebf293173a4c18bc00b85160377cc99d8012",
+      "content_type": "image/png",
+      "updated": "2026-11-26T07:42:50.034000+00:00"
+    },
+    {
+      "path": "images/sprite_sheets/november_1912_a_bakery_in_moabit/55eb31357d191a8be9f3eee4e30344a779a06243aa90f2962701f0cebc833135.png",
+      "category": "images/sprite_sheets",
+      "filename": "55eb31357d191a8be9f3eee4e30344a779a06243aa90f2962701f0cebc833135.png",
+      "generation": "1795161843567108",
+      "bytes": 3603907,
+      "sha256": "55eb31357d191a8be9f3eee4e30344a779a06243aa90f2962701f0cebc833135",
+      "content_type": "image/png",
+      "updated": "2026-11-20T08:04:03.571000+00:00"
+    },
+    {
+      "path": "images/sprite_sheets/november_1912_a_bakery_in_moabit/74be56127065fb44f323e7053d3c8571bc5072056cacd468d06e184cfe27782e.png",
+      "category": "images/sprite_sheets",
+      "filename": "74be56127065fb44f323e7053d3c8571bc5072056cacd468d06e184cfe27782e.png",
+      "generation": "1795166954862182",
+      "bytes": 3485975,
+      "sha256": "74be56127065fb44f323e7053d3c8571bc5072056cacd468d06e184cfe27782e",
+      "content_type": "image/png",
+      "updated": "2026-11-20T09:29:14.865000+00:00"
+    },
+    {
+      "path": "images/sprite_sheets/november_1912_a_bakery_in_moabit/8ac9b245b480fdcc87877cfac0e7ff8b4cfb1edd4c2b4bf6c53f00283be301fd.png",
+      "category": "images/sprite_sheets",
+      "filename": "8ac9b245b480fdcc87877cfac0e7ff8b4cfb1edd4c2b4bf6c53f00283be301fd.png",
+      "generation": "1795166670946014",
+      "bytes": 3548054,
+      "sha256": "8ac9b245b480fdcc87877cfac0e7ff8b4cfb1edd4c2b4bf6c53f00283be301fd",
+      "content_type": "image/png",
+      "updated": "2026-11-20T09:24:30.952000+00:00"
+    },
+    {
+      "path": "images/sprite_sheets/november_1912_a_bakery_in_moabit/c362a1eeab46019952f208e0a01a4b87975a1641f33b36547f939b8399b1549d.png",
+      "category": "images/sprite_sheets",
+      "filename": "c362a1eeab46019952f208e0a01a4b87975a1641f33b36547f939b8399b1549d.png",
+      "generation": "1795166772307920",
+      "bytes": 3696007,
+      "sha256": "c362a1eeab46019952f208e0a01a4b87975a1641f33b36547f939b8399b1549d",
+      "content_type": "image/png",
+      "updated": "2026-11-20T09:26:12.312000+00:00"
+    },
+    {
+      "path": "images/sprite_sheets/november_1912_a_bakery_in_moabit/d78a3f742bf6a37f975341822c5b5fc05ff2531395321a669aa20252980c7f41.png",
+      "category": "images/sprite_sheets",
+      "filename": "d78a3f742bf6a37f975341822c5b5fc05ff2531395321a669aa20252980c7f41.png",
+      "generation": "1795167011222730",
+      "bytes": 3807154,
+      "sha256": "d78a3f742bf6a37f975341822c5b5fc05ff2531395321a669aa20252980c7f41",
+      "content_type": "image/png",
+      "updated": "2026-11-20T09:30:11.226000+00:00"
+    },
+    {
+      "path": "images/sprite_sheets/november_1912_a_bakery_in_moabit/e43c124458c64d5b2a202d1a08dcd6c92dbed953dd511fa11982ec57f3657648.png",
+      "category": "images/sprite_sheets",
+      "filename": "e43c124458c64d5b2a202d1a08dcd6c92dbed953dd511fa11982ec57f3657648.png",
+      "generation": "1795179315052867",
+      "bytes": 3412194,
+      "sha256": "e43c124458c64d5b2a202d1a08dcd6c92dbed953dd511fa11982ec57f3657648",
+      "content_type": "image/png",
+      "updated": "2026-11-20T12:55:15.057000+00:00"
+    },
+    {
+      "path": "images/sprite_sheets/november_1912_a_bakery_in_moabit/e73d0f8ea906120f9f83b1c76b554c26513b493a94bcbbd9939cbe6819d1db47.png",
+      "category": "images/sprite_sheets",
+      "filename": "e73d0f8ea906120f9f83b1c76b554c26513b493a94bcbbd9939cbe6819d1db47.png",
+      "generation": "1795179274237815",
+      "bytes": 3287255,
+      "sha256": "e73d0f8ea906120f9f83b1c76b554c26513b493a94bcbbd9939cbe6819d1db47",
+      "content_type": "image/png",
+      "updated": "2026-11-20T12:54:34.244000+00:00"
+    },
+    {
+      "path": "images/sprite_sheets/november_1912_a_bakery_in_moabit/ead4020771fad7e2295dbf4c086d0ece5abb392153b733cf8c0f13bf296bc8fb.png",
+      "category": "images/sprite_sheets",
+      "filename": "ead4020771fad7e2295dbf4c086d0ece5abb392153b733cf8c0f13bf296bc8fb.png",
+      "generation": "1795161734854798",
+      "bytes": 3836625,
+      "sha256": "ead4020771fad7e2295dbf4c086d0ece5abb392153b733cf8c0f13bf296bc8fb",
+      "content_type": "image/png",
+      "updated": "2026-11-20T08:02:14.858000+00:00"
+    },
+    {
+      "path": "images/sprite_sheets/november_1912_a_bakery_in_moabit/f139d1bb0f7610eb4313529859f8c57c957b0a316d187fca2bbc582255ac899f.png",
+      "category": "images/sprite_sheets",
+      "filename": "f139d1bb0f7610eb4313529859f8c57c957b0a316d187fca2bbc582255ac899f.png",
+      "generation": "1795166898224962",
+      "bytes": 3768326,
+      "sha256": "f139d1bb0f7610eb4313529859f8c57c957b0a316d187fca2bbc582255ac899f",
+      "content_type": "image/png",
+      "updated": "2026-11-20T09:28:18.229000+00:00"
+    },
+    {
+      "path": "images/sprite_sheets/orsi_in_november/07ac5a78a2883146731d0443d975eadf747247f6dd7ee258ec2569f7009149ec.png",
+      "category": "images/sprite_sheets",
+      "filename": "07ac5a78a2883146731d0443d975eadf747247f6dd7ee258ec2569f7009149ec.png",
+      "generation": "1795727914443892",
+      "bytes": 3448616,
+      "sha256": "07ac5a78a2883146731d0443d975eadf747247f6dd7ee258ec2569f7009149ec",
+      "content_type": "image/png",
+      "updated": "2026-11-26T21:18:34.447000+00:00"
+    },
+    {
+      "path": "images/sprite_sheets/orsi_in_november/156f8ea08deea7a6e3f4b88bc1199a9ac40c62d97d43cfcf5d6d02b5d6c3fac0.png",
+      "category": "images/sprite_sheets",
+      "filename": "156f8ea08deea7a6e3f4b88bc1199a9ac40c62d97d43cfcf5d6d02b5d6c3fac0.png",
+      "generation": "1795727922266486",
+      "bytes": 3987889,
+      "sha256": "156f8ea08deea7a6e3f4b88bc1199a9ac40c62d97d43cfcf5d6d02b5d6c3fac0",
+      "content_type": "image/png",
+      "updated": "2026-11-26T21:18:42.269000+00:00"
+    },
+    {
+      "path": "images/sprite_sheets/orsi_in_november/1cbbe6758239c44673630254d4d935c1319b45e891f390edf1d1972b3dc2d0ba.png",
+      "category": "images/sprite_sheets",
+      "filename": "1cbbe6758239c44673630254d4d935c1319b45e891f390edf1d1972b3dc2d0ba.png",
+      "generation": "1795727386946545",
+      "bytes": 3600321,
+      "sha256": "1cbbe6758239c44673630254d4d935c1319b45e891f390edf1d1972b3dc2d0ba",
+      "content_type": "image/png",
+      "updated": "2026-11-26T21:09:46.951000+00:00"
+    },
+    {
+      "path": "images/sprite_sheets/orsi_in_november/375f693588c81824b8f2868484c13b899ae286d536f2b34380d42fc6520e81e6.png",
+      "category": "images/sprite_sheets",
+      "filename": "375f693588c81824b8f2868484c13b899ae286d536f2b34380d42fc6520e81e6.png",
+      "generation": "1795727913301755",
+      "bytes": 3618003,
+      "sha256": "375f693588c81824b8f2868484c13b899ae286d536f2b34380d42fc6520e81e6",
+      "content_type": "image/png",
+      "updated": "2026-11-26T21:18:33.305000+00:00"
+    },
+    {
+      "path": "images/sprite_sheets/orsi_in_november/3c11783d7ff9f172b42965601b7395c9f2ec02c5c80ca3d6c36f663df6e57672.png",
+      "category": "images/sprite_sheets",
+      "filename": "3c11783d7ff9f172b42965601b7395c9f2ec02c5c80ca3d6c36f663df6e57672.png",
+      "generation": "1795685652019904",
+      "bytes": 3581364,
+      "sha256": "3c11783d7ff9f172b42965601b7395c9f2ec02c5c80ca3d6c36f663df6e57672",
+      "content_type": "image/png",
+      "updated": "2026-11-26T09:34:12.023000+00:00"
+    },
+    {
+      "path": "images/sprite_sheets/orsi_in_november/44da6ff2705929281c11da5a59907d3491f72eddbccbc69edc306e7e8319d32c.png",
+      "category": "images/sprite_sheets",
+      "filename": "44da6ff2705929281c11da5a59907d3491f72eddbccbc69edc306e7e8319d32c.png",
+      "generation": "1795727912163984",
+      "bytes": 3465493,
+      "sha256": "44da6ff2705929281c11da5a59907d3491f72eddbccbc69edc306e7e8319d32c",
+      "content_type": "image/png",
+      "updated": "2026-11-26T21:18:32.167000+00:00"
+    },
+    {
+      "path": "images/sprite_sheets/orsi_in_november/44f7deca7cf3845c76dcbea0c5b4a647edd2c78c76f95d00b15de0c59f432d1a.png",
+      "category": "images/sprite_sheets",
+      "filename": "44f7deca7cf3845c76dcbea0c5b4a647edd2c78c76f95d00b15de0c59f432d1a.png",
+      "generation": "1795727909789030",
+      "bytes": 3529983,
+      "sha256": "44f7deca7cf3845c76dcbea0c5b4a647edd2c78c76f95d00b15de0c59f432d1a",
+      "content_type": "image/png",
+      "updated": "2026-11-26T21:18:29.793000+00:00"
+    },
+    {
+      "path": "images/sprite_sheets/orsi_in_november/5f813c2210067d28db4746e067b80b6233dead1f5b874a43786d06a1b305c012.png",
+      "category": "images/sprite_sheets",
+      "filename": "5f813c2210067d28db4746e067b80b6233dead1f5b874a43786d06a1b305c012.png",
+      "generation": "1795685676689051",
+      "bytes": 4040179,
+      "sha256": "5f813c2210067d28db4746e067b80b6233dead1f5b874a43786d06a1b305c012",
+      "content_type": "image/png",
+      "updated": "2026-11-26T09:34:36.691000+00:00"
+    },
+    {
+      "path": "images/sprite_sheets/orsi_in_november/7dfac28c937207195dd7945ddcc3fbbe6d9f0280bcde046bc15d3a2fc4f5f139.png",
+      "category": "images/sprite_sheets",
+      "filename": "7dfac28c937207195dd7945ddcc3fbbe6d9f0280bcde046bc15d3a2fc4f5f139.png",
+      "generation": "1795685655970174",
+      "bytes": 3741694,
+      "sha256": "7dfac28c937207195dd7945ddcc3fbbe6d9f0280bcde046bc15d3a2fc4f5f139",
+      "content_type": "image/png",
+      "updated": "2026-11-26T09:34:15.973000+00:00"
+    },
+    {
+      "path": "images/sprite_sheets/orsi_in_november/8827b9ee736c1615066504a78d12d9907cdd362b556ab5c1850ca6bcf6e1db36.png",
+      "category": "images/sprite_sheets",
+      "filename": "8827b9ee736c1615066504a78d12d9907cdd362b556ab5c1850ca6bcf6e1db36.png",
+      "generation": "1795685678001782",
+      "bytes": 3736550,
+      "sha256": "8827b9ee736c1615066504a78d12d9907cdd362b556ab5c1850ca6bcf6e1db36",
+      "content_type": "image/png",
+      "updated": "2026-11-26T09:34:38.005000+00:00"
+    },
+    {
+      "path": "images/sprite_sheets/orsi_in_november/a4e8c5a04f4bffca585814d9bc2bdc33f704a298ebc8b725695a903113e8690e.png",
+      "category": "images/sprite_sheets",
+      "filename": "a4e8c5a04f4bffca585814d9bc2bdc33f704a298ebc8b725695a903113e8690e.png",
+      "generation": "1795727396386444",
+      "bytes": 3691149,
+      "sha256": "a4e8c5a04f4bffca585814d9bc2bdc33f704a298ebc8b725695a903113e8690e",
+      "content_type": "image/png",
+      "updated": "2026-11-26T21:09:56.389000+00:00"
+    },
+    {
+      "path": "images/sprite_sheets/orsi_in_november/aa104eb634477021bd46acd15fb0f4aff60bacc3befa4a356813e59a7ba44641.png",
+      "category": "images/sprite_sheets",
+      "filename": "aa104eb634477021bd46acd15fb0f4aff60bacc3befa4a356813e59a7ba44641.png",
+      "generation": "1795727382443994",
+      "bytes": 3771012,
+      "sha256": "aa104eb634477021bd46acd15fb0f4aff60bacc3befa4a356813e59a7ba44641",
+      "content_type": "image/png",
+      "updated": "2026-11-26T21:09:42.446000+00:00"
+    },
+    {
+      "path": "images/sprite_sheets/orsi_in_november/b01260d1fb6a5d346ab1189917c301a66530889dcd45c36955a7c9a3983569b5.png",
+      "category": "images/sprite_sheets",
+      "filename": "b01260d1fb6a5d346ab1189917c301a66530889dcd45c36955a7c9a3983569b5.png",
+      "generation": "1795685654626785",
+      "bytes": 3767287,
+      "sha256": "b01260d1fb6a5d346ab1189917c301a66530889dcd45c36955a7c9a3983569b5",
+      "content_type": "image/png",
+      "updated": "2026-11-26T09:34:14.629000+00:00"
+    },
+    {
+      "path": "images/sprite_sheets/orsi_in_november/ba16d96562d9082ed8d246c356c88891c2928fee4b562ba653ac8d348a681756.png",
+      "category": "images/sprite_sheets",
+      "filename": "ba16d96562d9082ed8d246c356c88891c2928fee4b562ba653ac8d348a681756.png",
+      "generation": "1795685657362155",
+      "bytes": 4279522,
+      "sha256": "ba16d96562d9082ed8d246c356c88891c2928fee4b562ba653ac8d348a681756",
+      "content_type": "image/png",
+      "updated": "2026-11-26T09:34:17.366000+00:00"
+    },
+    {
+      "path": "images/sprite_sheets/orsi_in_november/cf35a06d81ceae868d04cb0f72442b9bd55450554a9b4031a0f48c85ac5b6573.png",
+      "category": "images/sprite_sheets",
+      "filename": "cf35a06d81ceae868d04cb0f72442b9bd55450554a9b4031a0f48c85ac5b6573.png",
+      "generation": "1795727910979010",
+      "bytes": 3822250,
+      "sha256": "cf35a06d81ceae868d04cb0f72442b9bd55450554a9b4031a0f48c85ac5b6573",
+      "content_type": "image/png",
+      "updated": "2026-11-26T21:18:30.982000+00:00"
+    },
+    {
+      "path": "images/sprite_sheets/orsi_in_november/d0a23ee401df4b1668e7f332a670cfc9ab389ac63eb221c7aabe90d3f716ca5a.png",
+      "category": "images/sprite_sheets",
+      "filename": "d0a23ee401df4b1668e7f332a670cfc9ab389ac63eb221c7aabe90d3f716ca5a.png",
+      "generation": "1795727384828881",
+      "bytes": 3590506,
+      "sha256": "d0a23ee401df4b1668e7f332a670cfc9ab389ac63eb221c7aabe90d3f716ca5a",
+      "content_type": "image/png",
+      "updated": "2026-11-26T21:09:44.832000+00:00"
+    },
+    {
+      "path": "images/sprite_sheets/orsi_in_november/da76e4fd53eb00d75cdd2ff4678b331e84a3d353ee331a882a267f223e923fa2.png",
+      "category": "images/sprite_sheets",
+      "filename": "da76e4fd53eb00d75cdd2ff4678b331e84a3d353ee331a882a267f223e923fa2.png",
+      "generation": "1795727381236642",
+      "bytes": 4143938,
+      "sha256": "da76e4fd53eb00d75cdd2ff4678b331e84a3d353ee331a882a267f223e923fa2",
+      "content_type": "image/png",
+      "updated": "2026-11-26T21:09:41.239000+00:00"
+    },
+    {
+      "path": "images/sprite_sheets/orsi_in_november/f280710b50f3c3ade77f06d80d5b96f791b5c6e757a7f54b22a8e19dc95cad3e.png",
+      "category": "images/sprite_sheets",
+      "filename": "f280710b50f3c3ade77f06d80d5b96f791b5c6e757a7f54b22a8e19dc95cad3e.png",
+      "generation": "1795685653355777",
+      "bytes": 3877533,
+      "sha256": "f280710b50f3c3ade77f06d80d5b96f791b5c6e757a7f54b22a8e19dc95cad3e",
+      "content_type": "image/png",
+      "updated": "2026-11-26T09:34:13.359000+00:00"
+    },
+    {
+      "path": "images/sprite_sheets/orsi_in_november/f46c980fb960e332e50f24cb628c7028950309d097e7e915efdbbc24ed4bf6b6.png",
+      "category": "images/sprite_sheets",
+      "filename": "f46c980fb960e332e50f24cb628c7028950309d097e7e915efdbbc24ed4bf6b6.png",
+      "generation": "1795727383685703",
+      "bytes": 3972505,
+      "sha256": "f46c980fb960e332e50f24cb628c7028950309d097e7e915efdbbc24ed4bf6b6",
+      "content_type": "image/png",
+      "updated": "2026-11-26T21:09:43.689000+00:00"
+    }
+  ]
+}
