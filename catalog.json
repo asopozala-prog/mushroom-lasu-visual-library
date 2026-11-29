@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "source_bucket": "mushroom-house-visual-assets",
-  "published_at": "2026-11-29T09:47:47.125693+00:00",
+  "published_at": "2026-11-29T09:47:52.425035+00:00",
   "assets": [
     {
       "path": "animations/gifs/butter_bread/2c9c322e54136e372f0ce4ee29c31e75438fd6a1d084c8a932c02cb35f6699e3.gif",
@@ -422,6 +422,16 @@
       "sha256": "0568e35a33b6768993fec335e7dd91181c3a081e8fc807ec102bdaa79692835c",
       "content_type": "image/gif",
       "updated": "2026-11-29T09:47:43.673452+00:00"
+    },
+    {
+      "path": "animations/gifs/nuts-attack/f1e5cacc623e2beaa4146ca43bbc395c4aae64970c2d8c89b6c403273431e5d7.gif",
+      "category": "animations/gifs",
+      "filename": "f1e5cacc623e2beaa4146ca43bbc395c4aae64970c2d8c89b6c403273431e5d7.gif",
+      "generation": "sha256:f1e5cacc623e2beaa4146ca43bbc395c4aae64970c2d8c89b6c403273431e5d7",
+      "bytes": 372687,
+      "sha256": "f1e5cacc623e2beaa4146ca43bbc395c4aae64970c2d8c89b6c403273431e5d7",
+      "content_type": "image/gif",
+      "updated": "2026-11-29T09:47:52.424242+00:00"
     },
     {
       "path": "animations/gifs/orsi_in_november/0132004dad99d48572b208aae51fdbf9165c48d0e632fcc4e8d1180b9c02ac95.gif",
