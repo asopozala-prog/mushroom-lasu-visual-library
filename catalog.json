@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "source_bucket": "mushroom-house-visual-assets",
-  "published_at": "2026-11-29T10:05:19.083353+00:00",
+  "published_at": "2026-11-29T10:05:22.571375+00:00",
   "assets": [
     {
       "path": "animations/gifs/butter_bread/2c9c322e54136e372f0ce4ee29c31e75438fd6a1d084c8a932c02cb35f6699e3.gif",
@@ -1668,6 +1668,16 @@
       "sha256": "9ed7f9ec1341df933de963aed1cd07712433d65f2786ee48d4c8e8be968822b0",
       "content_type": "image/png",
       "updated": "2026-11-29T10:05:01.846234+00:00"
+    },
+    {
+      "path": "images/sprite_sheets/roses_in_permanent_winter/b746376e0d76f89063934075e11828f00c17fc813ada7f3ad6e86610630c3c29.png",
+      "category": "images/sprite_sheets",
+      "filename": "b746376e0d76f89063934075e11828f00c17fc813ada7f3ad6e86610630c3c29.png",
+      "generation": "sha256:b746376e0d76f89063934075e11828f00c17fc813ada7f3ad6e86610630c3c29",
+      "bytes": 3044993,
+      "sha256": "b746376e0d76f89063934075e11828f00c17fc813ada7f3ad6e86610630c3c29",
+      "content_type": "image/png",
+      "updated": "2026-11-29T10:05:22.570307+00:00"
     }
   ]
 }
