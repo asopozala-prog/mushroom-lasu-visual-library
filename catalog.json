@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "source_bucket": "mushroom-house-visual-assets",
-  "published_at": "2026-11-29T07:50:06.190785+00:00",
+  "published_at": "2026-11-29T09:47:36.417304+00:00",
   "assets": [
     {
       "path": "animations/gifs/butter_bread/2c9c322e54136e372f0ce4ee29c31e75438fd6a1d084c8a932c02cb35f6699e3.gif",
@@ -1066,6 +1066,56 @@
       "sha256": "f139d1bb0f7610eb4313529859f8c57c957b0a316d187fca2bbc582255ac899f",
       "content_type": "image/png",
       "updated": "2026-11-20T09:28:18.229000+00:00"
+    },
+    {
+      "path": "images/sprite_sheets/nuts-attack/84ac84a8e56672ac2a1859492dabac8b3bbe16064e3119b88b44470f68cf4835.png",
+      "category": "images/sprite_sheets",
+      "filename": "84ac84a8e56672ac2a1859492dabac8b3bbe16064e3119b88b44470f68cf4835.png",
+      "generation": "sha256:84ac84a8e56672ac2a1859492dabac8b3bbe16064e3119b88b44470f68cf4835",
+      "bytes": 2593590,
+      "sha256": "84ac84a8e56672ac2a1859492dabac8b3bbe16064e3119b88b44470f68cf4835",
+      "content_type": "image/png",
+      "updated": "2026-11-29T09:47:36.395828+00:00"
+    },
+    {
+      "path": "images/sprite_sheets/nuts-attack/bea3f00ec772e544408618ce9ec1112ef530df6cbec64c118b3b968b19b236bf.png",
+      "category": "images/sprite_sheets",
+      "filename": "bea3f00ec772e544408618ce9ec1112ef530df6cbec64c118b3b968b19b236bf.png",
+      "generation": "sha256:bea3f00ec772e544408618ce9ec1112ef530df6cbec64c118b3b968b19b236bf",
+      "bytes": 2817761,
+      "sha256": "bea3f00ec772e544408618ce9ec1112ef530df6cbec64c118b3b968b19b236bf",
+      "content_type": "image/png",
+      "updated": "2026-11-29T09:47:36.378585+00:00"
+    },
+    {
+      "path": "images/sprite_sheets/nuts-attack/cebaf2ef0ff9e3f8808cedd8a2315bbeb8f2963ee24a1e57781e10dfac163ec6.png",
+      "category": "images/sprite_sheets",
+      "filename": "cebaf2ef0ff9e3f8808cedd8a2315bbeb8f2963ee24a1e57781e10dfac163ec6.png",
+      "generation": "sha256:cebaf2ef0ff9e3f8808cedd8a2315bbeb8f2963ee24a1e57781e10dfac163ec6",
+      "bytes": 2701929,
+      "sha256": "cebaf2ef0ff9e3f8808cedd8a2315bbeb8f2963ee24a1e57781e10dfac163ec6",
+      "content_type": "image/png",
+      "updated": "2026-11-29T09:47:36.414935+00:00"
+    },
+    {
+      "path": "images/sprite_sheets/nuts-attack/f5bb43df3086424fb06e883b3452b49593e6f14ebc368dccfc630699fff473b7.png",
+      "category": "images/sprite_sheets",
+      "filename": "f5bb43df3086424fb06e883b3452b49593e6f14ebc368dccfc630699fff473b7.png",
+      "generation": "sha256:f5bb43df3086424fb06e883b3452b49593e6f14ebc368dccfc630699fff473b7",
+      "bytes": 2788904,
+      "sha256": "f5bb43df3086424fb06e883b3452b49593e6f14ebc368dccfc630699fff473b7",
+      "content_type": "image/png",
+      "updated": "2026-11-29T09:47:36.359996+00:00"
+    },
+    {
+      "path": "images/sprite_sheets/nuts-attack/fade8ea174866e9b0f0c523696c6df12e92347dbc2809f8bb0a953b1713ff142.jpg",
+      "category": "images/sprite_sheets",
+      "filename": "fade8ea174866e9b0f0c523696c6df12e92347dbc2809f8bb0a953b1713ff142.jpg",
+      "generation": "sha256:fade8ea174866e9b0f0c523696c6df12e92347dbc2809f8bb0a953b1713ff142",
+      "bytes": 151791,
+      "sha256": "fade8ea174866e9b0f0c523696c6df12e92347dbc2809f8bb0a953b1713ff142",
+      "content_type": "image/jpeg",
+      "updated": "2026-11-29T09:47:36.416576+00:00"
     },
     {
       "path": "images/sprite_sheets/orsi_in_november/07ac5a78a2883146731d0443d975eadf747247f6dd7ee258ec2569f7009149ec.png",
