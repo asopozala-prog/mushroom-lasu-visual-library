@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "source_bucket": "mushroom-house-visual-assets",
-  "published_at": "2026-11-29T09:53:36.903170+00:00",
+  "published_at": "2026-11-29T09:57:49.514048+00:00",
   "assets": [
     {
       "path": "animations/gifs/butter_bread/2c9c322e54136e372f0ce4ee29c31e75438fd6a1d084c8a932c02cb35f6699e3.gif",
@@ -794,6 +794,18 @@
       "sha256": "6d086c9402e021d230d95ecc3fdd9858fd4ddcac799f7dadd36aaf034712f651",
       "content_type": "image/png",
       "updated": "2026-11-29T07:50:06.189992+00:00",
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "path": "images/covers/by_theme/the_candle_can_hear_the_electricity/the_candle_can_hear_the_electricity_03.png",
+      "category": "images/covers",
+      "filename": "the_candle_can_hear_the_electricity_03.png",
+      "generation": "sha256:37c15647cbd865eba868821a366fbf3e693e83873ae33ac34d0ce18cda2ed092",
+      "bytes": 2061597,
+      "sha256": "37c15647cbd865eba868821a366fbf3e693e83873ae33ac34d0ce18cda2ed092",
+      "content_type": "image/png",
+      "updated": "2026-11-29T09:57:49.513396+00:00",
       "width": 1024,
       "height": 1024
     },
