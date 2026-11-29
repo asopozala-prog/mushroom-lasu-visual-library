@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "source_bucket": "mushroom-house-visual-assets",
-  "published_at": "2026-11-29T09:57:49.514048+00:00",
+  "published_at": "2026-11-29T10:05:01.875450+00:00",
   "assets": [
     {
       "path": "animations/gifs/butter_bread/2c9c322e54136e372f0ce4ee29c31e75438fd6a1d084c8a932c02cb35f6699e3.gif",
@@ -1588,6 +1588,56 @@
       "sha256": "f46c980fb960e332e50f24cb628c7028950309d097e7e915efdbbc24ed4bf6b6",
       "content_type": "image/png",
       "updated": "2026-11-26T21:09:43.689000+00:00"
+    },
+    {
+      "path": "images/sprite_sheets/roses_in_permanent_winter/0098dd00a877d0c95c005849c3e130a510d64422b4463868541fc71f48f9eb55.png",
+      "category": "images/sprite_sheets",
+      "filename": "0098dd00a877d0c95c005849c3e130a510d64422b4463868541fc71f48f9eb55.png",
+      "generation": "sha256:0098dd00a877d0c95c005849c3e130a510d64422b4463868541fc71f48f9eb55",
+      "bytes": 3624021,
+      "sha256": "0098dd00a877d0c95c005849c3e130a510d64422b4463868541fc71f48f9eb55",
+      "content_type": "image/png",
+      "updated": "2026-11-29T10:05:01.874231+00:00"
+    },
+    {
+      "path": "images/sprite_sheets/roses_in_permanent_winter/05363a5e879f18f67cd7023fb7373f31b4d6c7cbd58601819c7e6a532edbbc8a.png",
+      "category": "images/sprite_sheets",
+      "filename": "05363a5e879f18f67cd7023fb7373f31b4d6c7cbd58601819c7e6a532edbbc8a.png",
+      "generation": "sha256:05363a5e879f18f67cd7023fb7373f31b4d6c7cbd58601819c7e6a532edbbc8a",
+      "bytes": 3954576,
+      "sha256": "05363a5e879f18f67cd7023fb7373f31b4d6c7cbd58601819c7e6a532edbbc8a",
+      "content_type": "image/png",
+      "updated": "2026-11-29T10:05:01.855673+00:00"
+    },
+    {
+      "path": "images/sprite_sheets/roses_in_permanent_winter/2ddf5603ead23440e8d82b9934958cd6567e8c6e449be3e69ece9f21a17c7784.png",
+      "category": "images/sprite_sheets",
+      "filename": "2ddf5603ead23440e8d82b9934958cd6567e8c6e449be3e69ece9f21a17c7784.png",
+      "generation": "sha256:2ddf5603ead23440e8d82b9934958cd6567e8c6e449be3e69ece9f21a17c7784",
+      "bytes": 2678497,
+      "sha256": "2ddf5603ead23440e8d82b9934958cd6567e8c6e449be3e69ece9f21a17c7784",
+      "content_type": "image/png",
+      "updated": "2026-11-29T10:05:01.836607+00:00"
+    },
+    {
+      "path": "images/sprite_sheets/roses_in_permanent_winter/5a77117e50202e58ac410fcdab4fa125d0fa478bbbbafef3f8fab00f17d5142c.png",
+      "category": "images/sprite_sheets",
+      "filename": "5a77117e50202e58ac410fcdab4fa125d0fa478bbbbafef3f8fab00f17d5142c.png",
+      "generation": "sha256:5a77117e50202e58ac410fcdab4fa125d0fa478bbbbafef3f8fab00f17d5142c",
+      "bytes": 3943943,
+      "sha256": "5a77117e50202e58ac410fcdab4fa125d0fa478bbbbafef3f8fab00f17d5142c",
+      "content_type": "image/png",
+      "updated": "2026-11-29T10:05:01.864581+00:00"
+    },
+    {
+      "path": "images/sprite_sheets/roses_in_permanent_winter/9ed7f9ec1341df933de963aed1cd07712433d65f2786ee48d4c8e8be968822b0.png",
+      "category": "images/sprite_sheets",
+      "filename": "9ed7f9ec1341df933de963aed1cd07712433d65f2786ee48d4c8e8be968822b0.png",
+      "generation": "sha256:9ed7f9ec1341df933de963aed1cd07712433d65f2786ee48d4c8e8be968822b0",
+      "bytes": 3997720,
+      "sha256": "9ed7f9ec1341df933de963aed1cd07712433d65f2786ee48d4c8e8be968822b0",
+      "content_type": "image/png",
+      "updated": "2026-11-29T10:05:01.846234+00:00"
     }
   ]
 }
