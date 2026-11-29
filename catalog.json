@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "source_bucket": "mushroom-house-visual-assets",
-  "published_at": "2026-11-29T09:48:45.090799+00:00",
+  "published_at": "2026-11-29T09:53:08.592957+00:00",
   "assets": [
     {
       "path": "animations/gifs/butter_bread/2c9c322e54136e372f0ce4ee29c31e75438fd6a1d084c8a932c02cb35f6699e3.gif",
@@ -986,6 +986,56 @@
       "sha256": "f027bb871264064489fd2b066bfed8559eeb0b67331c8620ded765805fe5315c",
       "content_type": "image/png",
       "updated": "2026-11-23T07:03:36.649000+00:00"
+    },
+    {
+      "path": "images/sprite_sheets/deep_blue_divers/32c0b7d8a215abbf3a081d8af49e75d10feae83ba1e14b4b41075508ca29fc06.png",
+      "category": "images/sprite_sheets",
+      "filename": "32c0b7d8a215abbf3a081d8af49e75d10feae83ba1e14b4b41075508ca29fc06.png",
+      "generation": "sha256:32c0b7d8a215abbf3a081d8af49e75d10feae83ba1e14b4b41075508ca29fc06",
+      "bytes": 2936133,
+      "sha256": "32c0b7d8a215abbf3a081d8af49e75d10feae83ba1e14b4b41075508ca29fc06",
+      "content_type": "image/png",
+      "updated": "2026-11-29T09:53:08.554464+00:00"
+    },
+    {
+      "path": "images/sprite_sheets/deep_blue_divers/619b4ceb44ecf4ccdcf6dd95170448935e3384e2c3dc66e99cf0883fb6f641ed.png",
+      "category": "images/sprite_sheets",
+      "filename": "619b4ceb44ecf4ccdcf6dd95170448935e3384e2c3dc66e99cf0883fb6f641ed.png",
+      "generation": "sha256:619b4ceb44ecf4ccdcf6dd95170448935e3384e2c3dc66e99cf0883fb6f641ed",
+      "bytes": 2914590,
+      "sha256": "619b4ceb44ecf4ccdcf6dd95170448935e3384e2c3dc66e99cf0883fb6f641ed",
+      "content_type": "image/png",
+      "updated": "2026-11-29T09:53:08.535675+00:00"
+    },
+    {
+      "path": "images/sprite_sheets/deep_blue_divers/8613bbc7be10fe4e8b6e1919fe1b11984d11793714230df92868ef785b49ef46.png",
+      "category": "images/sprite_sheets",
+      "filename": "8613bbc7be10fe4e8b6e1919fe1b11984d11793714230df92868ef785b49ef46.png",
+      "generation": "sha256:8613bbc7be10fe4e8b6e1919fe1b11984d11793714230df92868ef785b49ef46",
+      "bytes": 2972151,
+      "sha256": "8613bbc7be10fe4e8b6e1919fe1b11984d11793714230df92868ef785b49ef46",
+      "content_type": "image/png",
+      "updated": "2026-11-29T09:53:08.591860+00:00"
+    },
+    {
+      "path": "images/sprite_sheets/deep_blue_divers/f30808fc3929728b91aaeb75949c138de3f07129844c852fc8df251cbca053c4.png",
+      "category": "images/sprite_sheets",
+      "filename": "f30808fc3929728b91aaeb75949c138de3f07129844c852fc8df251cbca053c4.png",
+      "generation": "sha256:f30808fc3929728b91aaeb75949c138de3f07129844c852fc8df251cbca053c4",
+      "bytes": 2748776,
+      "sha256": "f30808fc3929728b91aaeb75949c138de3f07129844c852fc8df251cbca053c4",
+      "content_type": "image/png",
+      "updated": "2026-11-29T09:53:08.516962+00:00"
+    },
+    {
+      "path": "images/sprite_sheets/deep_blue_divers/f9bcdf3dbce23e980dc1709a39ca15a0e1f869ed377160bb1a792172a704356a.png",
+      "category": "images/sprite_sheets",
+      "filename": "f9bcdf3dbce23e980dc1709a39ca15a0e1f869ed377160bb1a792172a704356a.png",
+      "generation": "sha256:f9bcdf3dbce23e980dc1709a39ca15a0e1f869ed377160bb1a792172a704356a",
+      "bytes": 2761790,
+      "sha256": "f9bcdf3dbce23e980dc1709a39ca15a0e1f869ed377160bb1a792172a704356a",
+      "content_type": "image/png",
+      "updated": "2026-11-29T09:53:08.572667+00:00"
     },
     {
       "path": "images/sprite_sheets/default/51660449e6804658ac19a738826e8638da7bd105acd5518bb2587f36c56d9bee.png",
