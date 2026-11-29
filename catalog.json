@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "source_bucket": "mushroom-house-visual-assets",
-  "published_at": "2026-11-29T09:48:29.050629+00:00",
+  "published_at": "2026-11-29T09:48:40.653961+00:00",
   "assets": [
     {
       "path": "animations/gifs/butter_bread/2c9c322e54136e372f0ce4ee29c31e75438fd6a1d084c8a932c02cb35f6699e3.gif",
@@ -432,6 +432,16 @@
       "sha256": "058da1f0229712f232d8a6533a4eb1df7f41c9cafe2cac0ab8f378c84e5ea7da",
       "content_type": "image/gif",
       "updated": "2026-11-29T09:48:24.448315+00:00"
+    },
+    {
+      "path": "animations/gifs/nuts-attack/3281b1d0f002828ded6e37bdea84bf9e71c1ffe25f64dfdff6264b60a6a30fd4.gif",
+      "category": "animations/gifs",
+      "filename": "3281b1d0f002828ded6e37bdea84bf9e71c1ffe25f64dfdff6264b60a6a30fd4.gif",
+      "generation": "sha256:3281b1d0f002828ded6e37bdea84bf9e71c1ffe25f64dfdff6264b60a6a30fd4",
+      "bytes": 512961,
+      "sha256": "3281b1d0f002828ded6e37bdea84bf9e71c1ffe25f64dfdff6264b60a6a30fd4",
+      "content_type": "image/gif",
+      "updated": "2026-11-29T09:48:40.653179+00:00"
     },
     {
       "path": "animations/gifs/nuts-attack/390d048501283329dc3d8d8fed13069b9a3181e743f0c16deb3f5dba5c25ae70.gif",
