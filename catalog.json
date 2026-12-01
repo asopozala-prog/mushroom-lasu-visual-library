@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "source_bucket": "mushroom-house-visual-assets",
-  "published_at": "2026-12-01T05:46:21.546381+00:00",
+  "published_at": "2026-12-01T05:46:48.227049+00:00",
   "assets": [
     {
       "path": "animations/gifs/butter_bread/2c9c322e54136e372f0ce4ee29c31e75438fd6a1d084c8a932c02cb35f6699e3.gif",
@@ -846,6 +846,18 @@
       "height": 1024
     },
     {
+      "path": "images/Lasu_images/mushroom_house_home/2b5b626cf5091f72d5954e64ed603c4daae3ec4588c6617252e7803671975faf.png",
+      "category": "images/Lasu_images",
+      "filename": "2b5b626cf5091f72d5954e64ed603c4daae3ec4588c6617252e7803671975faf.png",
+      "generation": "sha256:2b5b626cf5091f72d5954e64ed603c4daae3ec4588c6617252e7803671975faf",
+      "bytes": 2312154,
+      "sha256": "2b5b626cf5091f72d5954e64ed603c4daae3ec4588c6617252e7803671975faf",
+      "content_type": "image/png",
+      "updated": "2026-12-01T05:46:48.225817+00:00",
+      "width": 1024,
+      "height": 1024
+    },
+    {
       "path": "images/Lasu_images/mushroom_house_home/4e39b7519e7cde0439b3cb6c85c047dfadd8d0280e26e4f0d2d3d69f2f88bd6d.png",
       "category": "images/Lasu_images",
       "filename": "4e39b7519e7cde0439b3cb6c85c047dfadd8d0280e26e4f0d2d3d69f2f88bd6d.png",
@@ -904,6 +916,18 @@
       "updated": "2026-12-01T05:46:21.544985+00:00",
       "width": 1024,
       "height": 1536
+    },
+    {
+      "path": "images/Lasu_images/mushroom_house_home/b012509052330f180aca466511c688cdeb545d516f4e63b85d15a7c0a70c174a.png",
+      "category": "images/Lasu_images",
+      "filename": "b012509052330f180aca466511c688cdeb545d516f4e63b85d15a7c0a70c174a.png",
+      "generation": "sha256:b012509052330f180aca466511c688cdeb545d516f4e63b85d15a7c0a70c174a",
+      "bytes": 2145945,
+      "sha256": "b012509052330f180aca466511c688cdeb545d516f4e63b85d15a7c0a70c174a",
+      "content_type": "image/png",
+      "updated": "2026-12-01T05:46:48.216686+00:00",
+      "width": 1024,
+      "height": 1024
     },
     {
       "path": "images/Lasu_images/mushroom_house_home/c4e2e276bbab2204df2514c62d0e52021b2d6f8c9db098b4f0e64c13af32b474.png",
