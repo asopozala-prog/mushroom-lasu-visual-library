@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "source_bucket": "mushroom-house-visual-assets",
-  "published_at": "2026-12-01T05:46:48.227049+00:00",
+  "published_at": "2026-12-01T10:28:42.750879+00:00",
   "assets": [
     {
       "path": "animations/gifs/butter_bread/2c9c322e54136e372f0ce4ee29c31e75438fd6a1d084c8a932c02cb35f6699e3.gif",
@@ -1468,6 +1468,18 @@
       "updated": "2026-11-29T10:32:55.015890+00:00",
       "width": 1536,
       "height": 1024
+    },
+    {
+      "path": "images/covers/by_theme/a_floating_village_of_human_improvisation_treptower_park_berlin/a_floating_village_of_human_improvisation_treptower_park_berlin_01.png",
+      "category": "images/covers",
+      "filename": "a_floating_village_of_human_improvisation_treptower_park_berlin_01.png",
+      "generation": "sha256:33bb313de7d8b07d485c108ea404463497945928d37a47fb0cd4b85e9109890b",
+      "bytes": 3386375,
+      "sha256": "33bb313de7d8b07d485c108ea404463497945928d37a47fb0cd4b85e9109890b",
+      "content_type": "image/png",
+      "updated": "2026-12-01T10:28:42.749694+00:00",
+      "width": 1152,
+      "height": 1536
     },
     {
       "path": "images/covers/by_theme/the_candle_can_hear_the_electricity/the_candle_can_hear_the_electricity_01.png",
