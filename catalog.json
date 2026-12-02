@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "source_bucket": "mushroom-house-visual-assets",
-  "published_at": "2026-12-02T07:08:10.319857+00:00",
+  "published_at": "2026-12-02T07:11:32.970336+00:00",
   "assets": [
     {
       "path": "animations/gifs/butter_bread/2c9c322e54136e372f0ce4ee29c31e75438fd6a1d084c8a932c02cb35f6699e3.gif",
@@ -1970,6 +1970,16 @@
       "sha256": "7ba52767401e83b0247a4604cc804817e999d83172da556fadd42822787ff625",
       "content_type": "image/png",
       "updated": "2026-12-02T07:07:01.625450+00:00"
+    },
+    {
+      "path": "images/sprite_sheets/float_village_on_spree/85c9b1f89ec181954f8fbca08981e88fedc4e685dfaedbd43f3923fdf480ff74.png",
+      "category": "images/sprite_sheets",
+      "filename": "85c9b1f89ec181954f8fbca08981e88fedc4e685dfaedbd43f3923fdf480ff74.png",
+      "generation": "sha256:85c9b1f89ec181954f8fbca08981e88fedc4e685dfaedbd43f3923fdf480ff74",
+      "bytes": 2649106,
+      "sha256": "85c9b1f89ec181954f8fbca08981e88fedc4e685dfaedbd43f3923fdf480ff74",
+      "content_type": "image/png",
+      "updated": "2026-12-02T07:11:32.968348+00:00"
     },
     {
       "path": "images/sprite_sheets/float_village_on_spree/896cc1ec20b6b7a2044f88941747a337608c206537be4873534771d652840a67.png",
