@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "source_bucket": "mushroom-house-visual-assets",
-  "published_at": "2026-12-02T07:51:50.728846+00:00",
+  "published_at": "2026-12-02T07:52:39.560675+00:00",
   "assets": [
     {
       "path": "animations/gifs/butter_bread/2c9c322e54136e372f0ce4ee29c31e75438fd6a1d084c8a932c02cb35f6699e3.gif",
@@ -744,6 +744,18 @@
       "height": 256
     },
     {
+      "path": "animations/gifs/little_blue_demon/c62ce6b94c6b938b6bf3d38d4692722141cb0516b30442bd7bdf99b0e9203021.gif",
+      "category": "animations/gifs",
+      "filename": "c62ce6b94c6b938b6bf3d38d4692722141cb0516b30442bd7bdf99b0e9203021.gif",
+      "generation": "sha256:c62ce6b94c6b938b6bf3d38d4692722141cb0516b30442bd7bdf99b0e9203021",
+      "bytes": 669324,
+      "sha256": "c62ce6b94c6b938b6bf3d38d4692722141cb0516b30442bd7bdf99b0e9203021",
+      "content_type": "image/gif",
+      "updated": "2026-12-02T07:52:39.558068+00:00",
+      "width": 314,
+      "height": 314
+    },
+    {
       "path": "animations/gifs/little_blue_demon/cc38eb7b707d7983bb84cd5cb75f3c7546e9209ce5a8ea8b8aca42ae653dd823.gif",
       "category": "animations/gifs",
       "filename": "cc38eb7b707d7983bb84cd5cb75f3c7546e9209ce5a8ea8b8aca42ae653dd823.gif",
@@ -766,6 +778,18 @@
       "updated": "2026-12-02T07:46:01.378152+00:00",
       "width": 256,
       "height": 256
+    },
+    {
+      "path": "animations/gifs/little_blue_demon/e20b15dbacc76b3add9c1de1177824c1536c0c00a847af3ffc9da405a564f216.gif",
+      "category": "animations/gifs",
+      "filename": "e20b15dbacc76b3add9c1de1177824c1536c0c00a847af3ffc9da405a564f216.gif",
+      "generation": "sha256:e20b15dbacc76b3add9c1de1177824c1536c0c00a847af3ffc9da405a564f216",
+      "bytes": 747004,
+      "sha256": "e20b15dbacc76b3add9c1de1177824c1536c0c00a847af3ffc9da405a564f216",
+      "content_type": "image/gif",
+      "updated": "2026-12-02T07:52:39.559232+00:00",
+      "width": 314,
+      "height": 314
     },
     {
       "path": "animations/gifs/mushroom_village_musician/257ac892ceb104c83d88d5be37b35ffbe2082ae5b39643227276177f778be2a3.gif",
