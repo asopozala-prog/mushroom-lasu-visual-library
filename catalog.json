@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "source_bucket": "mushroom-house-visual-assets",
-  "published_at": "2026-12-02T07:07:18.509996+00:00",
+  "published_at": "2026-12-02T07:07:23.922942+00:00",
   "assets": [
     {
       "path": "animations/gifs/butter_bread/2c9c322e54136e372f0ce4ee29c31e75438fd6a1d084c8a932c02cb35f6699e3.gif",
@@ -302,6 +302,16 @@
       "sha256": "90aba650906b2e07747cc964aa3576e3088f04c91182554538eb06a11710231e",
       "content_type": "image/gif",
       "updated": "2026-12-02T07:07:18.508122+00:00"
+    },
+    {
+      "path": "animations/gifs/float_village_on_spree/fa882a6fa3995bc17768ecaff9275dc4a4f6ff9c640e5eb2ec9809a318661be9.gif",
+      "category": "animations/gifs",
+      "filename": "fa882a6fa3995bc17768ecaff9275dc4a4f6ff9c640e5eb2ec9809a318661be9.gif",
+      "generation": "sha256:fa882a6fa3995bc17768ecaff9275dc4a4f6ff9c640e5eb2ec9809a318661be9",
+      "bytes": 821171,
+      "sha256": "fa882a6fa3995bc17768ecaff9275dc4a4f6ff9c640e5eb2ec9809a318661be9",
+      "content_type": "image/gif",
+      "updated": "2026-12-02T07:07:23.921621+00:00"
     },
     {
       "path": "animations/gifs/mushroom_village_musician/257ac892ceb104c83d88d5be37b35ffbe2082ae5b39643227276177f778be2a3.gif",
