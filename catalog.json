@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "source_bucket": "mushroom-house-visual-assets",
-  "published_at": "2026-12-02T07:44:20.410876+00:00",
+  "published_at": "2026-12-02T07:46:01.379344+00:00",
   "assets": [
     {
       "path": "animations/gifs/butter_bread/2c9c322e54136e372f0ce4ee29c31e75438fd6a1d084c8a932c02cb35f6699e3.gif",
@@ -588,6 +588,18 @@
       "updated": "2026-12-02T07:07:23.921621+00:00"
     },
     {
+      "path": "animations/gifs/little_blue_demon/1dee14d5bbfb995e269412d2f06c00e343122afe48675a195c22c347d7f0758d.gif",
+      "category": "animations/gifs",
+      "filename": "1dee14d5bbfb995e269412d2f06c00e343122afe48675a195c22c347d7f0758d.gif",
+      "generation": "sha256:1dee14d5bbfb995e269412d2f06c00e343122afe48675a195c22c347d7f0758d",
+      "bytes": 238278,
+      "sha256": "1dee14d5bbfb995e269412d2f06c00e343122afe48675a195c22c347d7f0758d",
+      "content_type": "image/gif",
+      "updated": "2026-12-02T07:46:01.376780+00:00",
+      "width": 256,
+      "height": 256
+    },
+    {
       "path": "animations/gifs/little_blue_demon/34895af97b7548af2fea06f675e9800266b2b1199f65207f3f8cda73d7d767e0.gif",
       "category": "animations/gifs",
       "filename": "34895af97b7548af2fea06f675e9800266b2b1199f65207f3f8cda73d7d767e0.gif",
@@ -598,6 +610,54 @@
       "updated": "2026-12-02T07:44:20.409412+00:00",
       "width": 314,
       "height": 314
+    },
+    {
+      "path": "animations/gifs/little_blue_demon/3f2c0a6e0b281186502176a8c67b5d3bb68ff6ebb908b96f17e931e4fbbc0de7.gif",
+      "category": "animations/gifs",
+      "filename": "3f2c0a6e0b281186502176a8c67b5d3bb68ff6ebb908b96f17e931e4fbbc0de7.gif",
+      "generation": "sha256:3f2c0a6e0b281186502176a8c67b5d3bb68ff6ebb908b96f17e931e4fbbc0de7",
+      "bytes": 42846,
+      "sha256": "3f2c0a6e0b281186502176a8c67b5d3bb68ff6ebb908b96f17e931e4fbbc0de7",
+      "content_type": "image/gif",
+      "updated": "2026-12-02T07:46:01.375096+00:00",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "path": "animations/gifs/little_blue_demon/548855e61ed39871039e02032b9289a48324e1c6416eeede0ba133f9291379d0.gif",
+      "category": "animations/gifs",
+      "filename": "548855e61ed39871039e02032b9289a48324e1c6416eeede0ba133f9291379d0.gif",
+      "generation": "sha256:548855e61ed39871039e02032b9289a48324e1c6416eeede0ba133f9291379d0",
+      "bytes": 50349,
+      "sha256": "548855e61ed39871039e02032b9289a48324e1c6416eeede0ba133f9291379d0",
+      "content_type": "image/gif",
+      "updated": "2026-12-02T07:46:01.378385+00:00",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "path": "animations/gifs/little_blue_demon/6d1cd602df50ad436d7bbb41e2c0aa7b45b6ff2ad15ff5d0ca9fb97b7be5f810.gif",
+      "category": "animations/gifs",
+      "filename": "6d1cd602df50ad436d7bbb41e2c0aa7b45b6ff2ad15ff5d0ca9fb97b7be5f810.gif",
+      "generation": "sha256:6d1cd602df50ad436d7bbb41e2c0aa7b45b6ff2ad15ff5d0ca9fb97b7be5f810",
+      "bytes": 216953,
+      "sha256": "6d1cd602df50ad436d7bbb41e2c0aa7b45b6ff2ad15ff5d0ca9fb97b7be5f810",
+      "content_type": "image/gif",
+      "updated": "2026-12-02T07:46:01.376299+00:00",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "path": "animations/gifs/little_blue_demon/70aeead5677a2d031fda2bd4df15d7f4f2aeb783aff3502bb95b9ae95bfecf8d.gif",
+      "category": "animations/gifs",
+      "filename": "70aeead5677a2d031fda2bd4df15d7f4f2aeb783aff3502bb95b9ae95bfecf8d.gif",
+      "generation": "sha256:70aeead5677a2d031fda2bd4df15d7f4f2aeb783aff3502bb95b9ae95bfecf8d",
+      "bytes": 290599,
+      "sha256": "70aeead5677a2d031fda2bd4df15d7f4f2aeb783aff3502bb95b9ae95bfecf8d",
+      "content_type": "image/gif",
+      "updated": "2026-12-02T07:46:01.377758+00:00",
+      "width": 256,
+      "height": 256
     },
     {
       "path": "animations/gifs/little_blue_demon/7556c0136cd55107f4130d2fa88f08701aadcf00a574370187ff0826897d8a3e.gif",
@@ -612,6 +672,18 @@
       "height": 314
     },
     {
+      "path": "animations/gifs/little_blue_demon/7eefba9ca67373288aa159a231c8f3821a4284ebe88edc2c91bbab66f8a2cb6d.gif",
+      "category": "animations/gifs",
+      "filename": "7eefba9ca67373288aa159a231c8f3821a4284ebe88edc2c91bbab66f8a2cb6d.gif",
+      "generation": "sha256:7eefba9ca67373288aa159a231c8f3821a4284ebe88edc2c91bbab66f8a2cb6d",
+      "bytes": 68263,
+      "sha256": "7eefba9ca67373288aa159a231c8f3821a4284ebe88edc2c91bbab66f8a2cb6d",
+      "content_type": "image/gif",
+      "updated": "2026-12-02T07:46:01.375641+00:00",
+      "width": 256,
+      "height": 256
+    },
+    {
       "path": "animations/gifs/little_blue_demon/82a5011e5498b0fb25bc5c23f26a216eaa11c241aca8faad51872ec18736743e.gif",
       "category": "animations/gifs",
       "filename": "82a5011e5498b0fb25bc5c23f26a216eaa11c241aca8faad51872ec18736743e.gif",
@@ -624,6 +696,42 @@
       "height": 314
     },
     {
+      "path": "animations/gifs/little_blue_demon/9061d5931fed2c773724f72df5975b507d6d289fb077940a78b3a05e6c94cf09.gif",
+      "category": "animations/gifs",
+      "filename": "9061d5931fed2c773724f72df5975b507d6d289fb077940a78b3a05e6c94cf09.gif",
+      "generation": "sha256:9061d5931fed2c773724f72df5975b507d6d289fb077940a78b3a05e6c94cf09",
+      "bytes": 212987,
+      "sha256": "9061d5931fed2c773724f72df5975b507d6d289fb077940a78b3a05e6c94cf09",
+      "content_type": "image/gif",
+      "updated": "2026-12-02T07:46:01.377223+00:00",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "path": "animations/gifs/little_blue_demon/b6704eba4bcc0b3c268d27bd6c12d73bb0c17b433a855bd9e65116a37b09aee1.gif",
+      "category": "animations/gifs",
+      "filename": "b6704eba4bcc0b3c268d27bd6c12d73bb0c17b433a855bd9e65116a37b09aee1.gif",
+      "generation": "sha256:b6704eba4bcc0b3c268d27bd6c12d73bb0c17b433a855bd9e65116a37b09aee1",
+      "bytes": 67101,
+      "sha256": "b6704eba4bcc0b3c268d27bd6c12d73bb0c17b433a855bd9e65116a37b09aee1",
+      "content_type": "image/gif",
+      "updated": "2026-12-02T07:46:01.375388+00:00",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "path": "animations/gifs/little_blue_demon/c53263f12111110da6712a6eb472c7ec1e61096a552137c65d49b2e822719279.gif",
+      "category": "animations/gifs",
+      "filename": "c53263f12111110da6712a6eb472c7ec1e61096a552137c65d49b2e822719279.gif",
+      "generation": "sha256:c53263f12111110da6712a6eb472c7ec1e61096a552137c65d49b2e822719279",
+      "bytes": 40989,
+      "sha256": "c53263f12111110da6712a6eb472c7ec1e61096a552137c65d49b2e822719279",
+      "content_type": "image/gif",
+      "updated": "2026-12-02T07:46:01.375860+00:00",
+      "width": 256,
+      "height": 256
+    },
+    {
       "path": "animations/gifs/little_blue_demon/cc38eb7b707d7983bb84cd5cb75f3c7546e9209ce5a8ea8b8aca42ae653dd823.gif",
       "category": "animations/gifs",
       "filename": "cc38eb7b707d7983bb84cd5cb75f3c7546e9209ce5a8ea8b8aca42ae653dd823.gif",
@@ -632,6 +740,18 @@
       "sha256": "cc38eb7b707d7983bb84cd5cb75f3c7546e9209ce5a8ea8b8aca42ae653dd823",
       "content_type": "image/gif",
       "updated": "2026-12-02T07:44:20.409837+00:00",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "path": "animations/gifs/little_blue_demon/cf2c59d5e35f6f8db94ca8e44dc5e5de37d540a3fbcda1c2bc1c704c2f871a4f.gif",
+      "category": "animations/gifs",
+      "filename": "cf2c59d5e35f6f8db94ca8e44dc5e5de37d540a3fbcda1c2bc1c704c2f871a4f.gif",
+      "generation": "sha256:cf2c59d5e35f6f8db94ca8e44dc5e5de37d540a3fbcda1c2bc1c704c2f871a4f",
+      "bytes": 178924,
+      "sha256": "cf2c59d5e35f6f8db94ca8e44dc5e5de37d540a3fbcda1c2bc1c704c2f871a4f",
+      "content_type": "image/gif",
+      "updated": "2026-12-02T07:46:01.378152+00:00",
       "width": 256,
       "height": 256
     },
