@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "source_bucket": "mushroom-house-visual-assets",
-  "published_at": "2026-12-02T07:07:34.143946+00:00",
+  "published_at": "2026-12-02T07:07:50.442045+00:00",
   "assets": [
     {
       "path": "animations/gifs/butter_bread/2c9c322e54136e372f0ce4ee29c31e75438fd6a1d084c8a932c02cb35f6699e3.gif",
@@ -1890,6 +1890,36 @@
       "sha256": "51660449e6804658ac19a738826e8638da7bd105acd5518bb2587f36c56d9bee",
       "content_type": "image/png",
       "updated": "2026-11-20T18:08:17.842000+00:00"
+    },
+    {
+      "path": "images/sprite_sheets/float_village_on_spree/00ba87c8da53f1e11c140f7cc3e99de996b3463f03acb76702ad0f6995e59ea6.png",
+      "category": "images/sprite_sheets",
+      "filename": "00ba87c8da53f1e11c140f7cc3e99de996b3463f03acb76702ad0f6995e59ea6.png",
+      "generation": "sha256:00ba87c8da53f1e11c140f7cc3e99de996b3463f03acb76702ad0f6995e59ea6",
+      "bytes": 2404517,
+      "sha256": "00ba87c8da53f1e11c140f7cc3e99de996b3463f03acb76702ad0f6995e59ea6",
+      "content_type": "image/png",
+      "updated": "2026-12-02T07:07:50.440755+00:00"
+    },
+    {
+      "path": "images/sprite_sheets/float_village_on_spree/3f94b33f382cc03fa6c1371e7e4c8b26c8ad7771fe64da44e436cca070328763.png",
+      "category": "images/sprite_sheets",
+      "filename": "3f94b33f382cc03fa6c1371e7e4c8b26c8ad7771fe64da44e436cca070328763.png",
+      "generation": "sha256:3f94b33f382cc03fa6c1371e7e4c8b26c8ad7771fe64da44e436cca070328763",
+      "bytes": 3173537,
+      "sha256": "3f94b33f382cc03fa6c1371e7e4c8b26c8ad7771fe64da44e436cca070328763",
+      "content_type": "image/png",
+      "updated": "2026-12-02T07:07:50.400475+00:00"
+    },
+    {
+      "path": "images/sprite_sheets/float_village_on_spree/41235e3b3a157068c136392cd6c5094d5a19f1cb1d7ebc6bec1e29cfb05e4145.png",
+      "category": "images/sprite_sheets",
+      "filename": "41235e3b3a157068c136392cd6c5094d5a19f1cb1d7ebc6bec1e29cfb05e4145.png",
+      "generation": "sha256:41235e3b3a157068c136392cd6c5094d5a19f1cb1d7ebc6bec1e29cfb05e4145",
+      "bytes": 3223035,
+      "sha256": "41235e3b3a157068c136392cd6c5094d5a19f1cb1d7ebc6bec1e29cfb05e4145",
+      "content_type": "image/png",
+      "updated": "2026-12-02T07:07:50.422580+00:00"
     },
     {
       "path": "images/sprite_sheets/float_village_on_spree/41feeec7b332b3b6834daf3f43189637f0ff22ba9cf8f5d4e4f6f226c462ad98.png",
