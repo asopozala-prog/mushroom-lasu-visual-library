@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "source_bucket": "mushroom-house-visual-assets",
-  "published_at": "2026-12-02T07:55:05.279079+00:00",
+  "published_at": "2026-12-02T08:00:08.467604+00:00",
   "assets": [
     {
       "path": "animations/gifs/butter_bread/2c9c322e54136e372f0ce4ee29c31e75438fd6a1d084c8a932c02cb35f6699e3.gif",
@@ -792,6 +792,18 @@
       "height": 314
     },
     {
+      "path": "animations/gifs/little_mushroom_and_dogs/12a4783e4fa281adf20f32b20fd423344685daaf06a88ff8dd5a755158b8d064.gif",
+      "category": "animations/gifs",
+      "filename": "12a4783e4fa281adf20f32b20fd423344685daaf06a88ff8dd5a755158b8d064.gif",
+      "generation": "sha256:12a4783e4fa281adf20f32b20fd423344685daaf06a88ff8dd5a755158b8d064",
+      "bytes": 560639,
+      "sha256": "12a4783e4fa281adf20f32b20fd423344685daaf06a88ff8dd5a755158b8d064",
+      "content_type": "image/gif",
+      "updated": "2026-12-02T08:00:08.458054+00:00",
+      "width": 314,
+      "height": 314
+    },
+    {
       "path": "animations/gifs/little_mushroom_and_dogs/19ebe4ed2d37c5966e0550af64697117616565fca6e85641bb49aa5417f369b1.gif",
       "category": "animations/gifs",
       "filename": "19ebe4ed2d37c5966e0550af64697117616565fca6e85641bb49aa5417f369b1.gif",
@@ -800,6 +812,18 @@
       "sha256": "19ebe4ed2d37c5966e0550af64697117616565fca6e85641bb49aa5417f369b1",
       "content_type": "image/gif",
       "updated": "2026-12-02T07:55:05.274924+00:00",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "path": "animations/gifs/little_mushroom_and_dogs/2301c5a3c5ab3d4159a81603fcb3b19d2a8221980ac820fb3c307bd943b7c6d3.gif",
+      "category": "animations/gifs",
+      "filename": "2301c5a3c5ab3d4159a81603fcb3b19d2a8221980ac820fb3c307bd943b7c6d3.gif",
+      "generation": "sha256:2301c5a3c5ab3d4159a81603fcb3b19d2a8221980ac820fb3c307bd943b7c6d3",
+      "bytes": 428258,
+      "sha256": "2301c5a3c5ab3d4159a81603fcb3b19d2a8221980ac820fb3c307bd943b7c6d3",
+      "content_type": "image/gif",
+      "updated": "2026-12-02T08:00:08.462274+00:00",
       "width": 256,
       "height": 256
     },
@@ -840,6 +864,18 @@
       "height": 256
     },
     {
+      "path": "animations/gifs/little_mushroom_and_dogs/4b6a86332330fc35e64d70c694a7f627128c3827c28b40cfea9f702c8db15b29.gif",
+      "category": "animations/gifs",
+      "filename": "4b6a86332330fc35e64d70c694a7f627128c3827c28b40cfea9f702c8db15b29.gif",
+      "generation": "sha256:4b6a86332330fc35e64d70c694a7f627128c3827c28b40cfea9f702c8db15b29",
+      "bytes": 791103,
+      "sha256": "4b6a86332330fc35e64d70c694a7f627128c3827c28b40cfea9f702c8db15b29",
+      "content_type": "image/gif",
+      "updated": "2026-12-02T08:00:08.459303+00:00",
+      "width": 314,
+      "height": 314
+    },
+    {
       "path": "animations/gifs/little_mushroom_and_dogs/53e9d9cec5d699ba4b73aa7c0ad8909ff1319dd7ccc3f026b34ea95693c4e720.gif",
       "category": "animations/gifs",
       "filename": "53e9d9cec5d699ba4b73aa7c0ad8909ff1319dd7ccc3f026b34ea95693c4e720.gif",
@@ -850,6 +886,18 @@
       "updated": "2026-12-02T07:55:05.273401+00:00",
       "width": 256,
       "height": 256
+    },
+    {
+      "path": "animations/gifs/little_mushroom_and_dogs/8628c1cc78be68b951c0d23d6fbc9ba51db6be3845c1843d04ee4715979e3902.gif",
+      "category": "animations/gifs",
+      "filename": "8628c1cc78be68b951c0d23d6fbc9ba51db6be3845c1843d04ee4715979e3902.gif",
+      "generation": "sha256:8628c1cc78be68b951c0d23d6fbc9ba51db6be3845c1843d04ee4715979e3902",
+      "bytes": 1561276,
+      "sha256": "8628c1cc78be68b951c0d23d6fbc9ba51db6be3845c1843d04ee4715979e3902",
+      "content_type": "image/gif",
+      "updated": "2026-12-02T08:00:08.466465+00:00",
+      "width": 314,
+      "height": 314
     },
     {
       "path": "animations/gifs/little_mushroom_and_dogs/96fdb9eea72d84e9af2d8451aa296f4bbb531522a3cd49e16d3d8d7c0762b6fb.gif",
@@ -874,6 +922,18 @@
       "updated": "2026-12-02T07:55:05.276296+00:00",
       "width": 256,
       "height": 256
+    },
+    {
+      "path": "animations/gifs/little_mushroom_and_dogs/9a4ecf4042551da93c047e041ee1c18e45453f54a597b3c28fb67480be0bf297.gif",
+      "category": "animations/gifs",
+      "filename": "9a4ecf4042551da93c047e041ee1c18e45453f54a597b3c28fb67480be0bf297.gif",
+      "generation": "sha256:9a4ecf4042551da93c047e041ee1c18e45453f54a597b3c28fb67480be0bf297",
+      "bytes": 620352,
+      "sha256": "9a4ecf4042551da93c047e041ee1c18e45453f54a597b3c28fb67480be0bf297",
+      "content_type": "image/gif",
+      "updated": "2026-12-02T08:00:08.464096+00:00",
+      "width": 256,
+      "height": 384
     },
     {
       "path": "animations/gifs/little_mushroom_and_dogs/bd2fb602a22e020f5f61fa7906892336658ca912b96ad72435b97da2c9ff56a0.gif",
@@ -908,6 +968,54 @@
       "sha256": "c09ec7153a31ef940cbadfbcf0934e99ed7441fa640a4d43bb084d4511d2c65e",
       "content_type": "image/gif",
       "updated": "2026-12-02T07:55:05.277316+00:00",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "path": "animations/gifs/little_mushroom_and_dogs/d9d78e3c0d53716fa56864312a133b9ec7e986ddd6359b2fae3cc0fd6e93bbc7.gif",
+      "category": "animations/gifs",
+      "filename": "d9d78e3c0d53716fa56864312a133b9ec7e986ddd6359b2fae3cc0fd6e93bbc7.gif",
+      "generation": "sha256:d9d78e3c0d53716fa56864312a133b9ec7e986ddd6359b2fae3cc0fd6e93bbc7",
+      "bytes": 594555,
+      "sha256": "d9d78e3c0d53716fa56864312a133b9ec7e986ddd6359b2fae3cc0fd6e93bbc7",
+      "content_type": "image/gif",
+      "updated": "2026-12-02T08:00:08.460256+00:00",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "path": "animations/gifs/little_mushroom_and_dogs/dbe348e2e59a792b585d59de2659030aee372160308a7722285f61c2cafbe54c.gif",
+      "category": "animations/gifs",
+      "filename": "dbe348e2e59a792b585d59de2659030aee372160308a7722285f61c2cafbe54c.gif",
+      "generation": "sha256:dbe348e2e59a792b585d59de2659030aee372160308a7722285f61c2cafbe54c",
+      "bytes": 893276,
+      "sha256": "dbe348e2e59a792b585d59de2659030aee372160308a7722285f61c2cafbe54c",
+      "content_type": "image/gif",
+      "updated": "2026-12-02T08:00:08.461555+00:00",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "path": "animations/gifs/little_mushroom_and_dogs/e740b180de3c3550c617da5d955688fd456d6ae1d66897f9a19b133926c5f460.gif",
+      "category": "animations/gifs",
+      "filename": "e740b180de3c3550c617da5d955688fd456d6ae1d66897f9a19b133926c5f460.gif",
+      "generation": "sha256:e740b180de3c3550c617da5d955688fd456d6ae1d66897f9a19b133926c5f460",
+      "bytes": 544009,
+      "sha256": "e740b180de3c3550c617da5d955688fd456d6ae1d66897f9a19b133926c5f460",
+      "content_type": "image/gif",
+      "updated": "2026-12-02T08:00:08.463121+00:00",
+      "width": 256,
+      "height": 256
+    },
+    {
+      "path": "animations/gifs/little_mushroom_and_dogs/e8fdd4223d6d6c0e8c085fe7763b29b9df7af6e55c34e440e95a007ea89306fc.gif",
+      "category": "animations/gifs",
+      "filename": "e8fdd4223d6d6c0e8c085fe7763b29b9df7af6e55c34e440e95a007ea89306fc.gif",
+      "generation": "sha256:e8fdd4223d6d6c0e8c085fe7763b29b9df7af6e55c34e440e95a007ea89306fc",
+      "bytes": 86027,
+      "sha256": "e8fdd4223d6d6c0e8c085fe7763b29b9df7af6e55c34e440e95a007ea89306fc",
+      "content_type": "image/gif",
+      "updated": "2026-12-02T08:00:08.464379+00:00",
       "width": 256,
       "height": 256
     },
