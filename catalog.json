@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "source_bucket": "mushroom-house-visual-assets",
-  "published_at": "2026-12-02T08:03:04.785792+00:00",
+  "published_at": "2026-12-02T08:05:12.755712+00:00",
   "assets": [
     {
       "path": "animations/gifs/butter_bread/2c9c322e54136e372f0ce4ee29c31e75438fd6a1d084c8a932c02cb35f6699e3.gif",
@@ -102,6 +102,30 @@
       "sha256": "f37684941777ea7b8fd01dd37ce19ebb84eded00fbe2f9e73b6561980d680b86",
       "content_type": "image/gif",
       "updated": "2026-11-20T18:15:23.070000+00:00"
+    },
+    {
+      "path": "animations/gifs/cacifer/1994d2e1e52bd31edfe7c3d9a2fd90e8a5f773a863f82e541c81d468ad0b0ab0.gif",
+      "category": "animations/gifs",
+      "filename": "1994d2e1e52bd31edfe7c3d9a2fd90e8a5f773a863f82e541c81d468ad0b0ab0.gif",
+      "generation": "sha256:1994d2e1e52bd31edfe7c3d9a2fd90e8a5f773a863f82e541c81d468ad0b0ab0",
+      "bytes": 814880,
+      "sha256": "1994d2e1e52bd31edfe7c3d9a2fd90e8a5f773a863f82e541c81d468ad0b0ab0",
+      "content_type": "image/gif",
+      "updated": "2026-12-02T08:05:12.752500+00:00",
+      "width": 314,
+      "height": 314
+    },
+    {
+      "path": "animations/gifs/cacifer/c267d3c663df2c03201f80726d7da10e06eac1eda4b9d9d167b9652234d5083c.gif",
+      "category": "animations/gifs",
+      "filename": "c267d3c663df2c03201f80726d7da10e06eac1eda4b9d9d167b9652234d5083c.gif",
+      "generation": "sha256:c267d3c663df2c03201f80726d7da10e06eac1eda4b9d9d167b9652234d5083c",
+      "bytes": 854106,
+      "sha256": "c267d3c663df2c03201f80726d7da10e06eac1eda4b9d9d167b9652234d5083c",
+      "content_type": "image/gif",
+      "updated": "2026-12-02T08:05:12.751188+00:00",
+      "width": 314,
+      "height": 314
     },
     {
       "path": "animations/gifs/coffee_shop/09ded567a0a098411bf950d783148de34e9a04c2032d20463af5fa22be213b64.gif",
@@ -1736,6 +1760,42 @@
       "sha256": "69a42dae43aa3f04139c58719ee3f15ec32a25c3926ef85b13d37b5d00403334",
       "content_type": "video/mp4",
       "updated": "2026-11-21T08:21:02.418000+00:00"
+    },
+    {
+      "path": "images/Lasu_images/cacifer/175314010c44a508cf3d9757c3c8e500823b73959aa63d2a3cda6f1dbb60ce13.jpg",
+      "category": "images/Lasu_images",
+      "filename": "175314010c44a508cf3d9757c3c8e500823b73959aa63d2a3cda6f1dbb60ce13.jpg",
+      "generation": "sha256:175314010c44a508cf3d9757c3c8e500823b73959aa63d2a3cda6f1dbb60ce13",
+      "bytes": 181746,
+      "sha256": "175314010c44a508cf3d9757c3c8e500823b73959aa63d2a3cda6f1dbb60ce13",
+      "content_type": "image/jpeg",
+      "updated": "2026-12-02T08:05:12.753078+00:00",
+      "width": 828,
+      "height": 1017
+    },
+    {
+      "path": "images/Lasu_images/cacifer/bf7668e2daf7114120b40a07df6a4b61ecb680e21acea47fbe8b0bab14bc143f.jpg",
+      "category": "images/Lasu_images",
+      "filename": "bf7668e2daf7114120b40a07df6a4b61ecb680e21acea47fbe8b0bab14bc143f.jpg",
+      "generation": "sha256:bf7668e2daf7114120b40a07df6a4b61ecb680e21acea47fbe8b0bab14bc143f",
+      "bytes": 349595,
+      "sha256": "bf7668e2daf7114120b40a07df6a4b61ecb680e21acea47fbe8b0bab14bc143f",
+      "content_type": "image/jpeg",
+      "updated": "2026-12-02T08:05:12.754503+00:00",
+      "width": 1254,
+      "height": 624
+    },
+    {
+      "path": "images/Lasu_images/cacifer/c63185c50a24f903b90b6c8f0d44a76eda9c1b6b3a8183e65c5c7df5f3bd0dc8.jpg",
+      "category": "images/Lasu_images",
+      "filename": "c63185c50a24f903b90b6c8f0d44a76eda9c1b6b3a8183e65c5c7df5f3bd0dc8.jpg",
+      "generation": "sha256:c63185c50a24f903b90b6c8f0d44a76eda9c1b6b3a8183e65c5c7df5f3bd0dc8",
+      "bytes": 360303,
+      "sha256": "c63185c50a24f903b90b6c8f0d44a76eda9c1b6b3a8183e65c5c7df5f3bd0dc8",
+      "content_type": "image/jpeg",
+      "updated": "2026-12-02T08:05:12.753752+00:00",
+      "width": 1254,
+      "height": 630
     },
     {
       "path": "images/Lasu_images/mushroom_house_home/1c5d5f9ee580698987435a60fe706acba2a82950462068a3de7513432b90da07.png",
