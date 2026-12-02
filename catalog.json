@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "source_bucket": "mushroom-house-visual-assets",
-  "published_at": "2026-12-01T10:28:42.750879+00:00",
+  "published_at": "2026-12-02T07:07:01.626654+00:00",
   "assets": [
     {
       "path": "animations/gifs/butter_bread/2c9c322e54136e372f0ce4ee29c31e75438fd6a1d084c8a932c02cb35f6699e3.gif",
@@ -1840,6 +1840,56 @@
       "sha256": "51660449e6804658ac19a738826e8638da7bd105acd5518bb2587f36c56d9bee",
       "content_type": "image/png",
       "updated": "2026-11-20T18:08:17.842000+00:00"
+    },
+    {
+      "path": "images/sprite_sheets/float_village_on_spree/41feeec7b332b3b6834daf3f43189637f0ff22ba9cf8f5d4e4f6f226c462ad98.png",
+      "category": "images/sprite_sheets",
+      "filename": "41feeec7b332b3b6834daf3f43189637f0ff22ba9cf8f5d4e4f6f226c462ad98.png",
+      "generation": "sha256:41feeec7b332b3b6834daf3f43189637f0ff22ba9cf8f5d4e4f6f226c462ad98",
+      "bytes": 3399164,
+      "sha256": "41feeec7b332b3b6834daf3f43189637f0ff22ba9cf8f5d4e4f6f226c462ad98",
+      "content_type": "image/png",
+      "updated": "2026-12-02T07:07:01.605902+00:00"
+    },
+    {
+      "path": "images/sprite_sheets/float_village_on_spree/7ba52767401e83b0247a4604cc804817e999d83172da556fadd42822787ff625.png",
+      "category": "images/sprite_sheets",
+      "filename": "7ba52767401e83b0247a4604cc804817e999d83172da556fadd42822787ff625.png",
+      "generation": "sha256:7ba52767401e83b0247a4604cc804817e999d83172da556fadd42822787ff625",
+      "bytes": 2461850,
+      "sha256": "7ba52767401e83b0247a4604cc804817e999d83172da556fadd42822787ff625",
+      "content_type": "image/png",
+      "updated": "2026-12-02T07:07:01.625450+00:00"
+    },
+    {
+      "path": "images/sprite_sheets/float_village_on_spree/896cc1ec20b6b7a2044f88941747a337608c206537be4873534771d652840a67.png",
+      "category": "images/sprite_sheets",
+      "filename": "896cc1ec20b6b7a2044f88941747a337608c206537be4873534771d652840a67.png",
+      "generation": "sha256:896cc1ec20b6b7a2044f88941747a337608c206537be4873534771d652840a67",
+      "bytes": 3378823,
+      "sha256": "896cc1ec20b6b7a2044f88941747a337608c206537be4873534771d652840a67",
+      "content_type": "image/png",
+      "updated": "2026-12-02T07:07:01.550528+00:00"
+    },
+    {
+      "path": "images/sprite_sheets/float_village_on_spree/a21f72c65ae5f11cb809bc677a9496f2b8378d38d22d4f0d50339ca7f051b111.png",
+      "category": "images/sprite_sheets",
+      "filename": "a21f72c65ae5f11cb809bc677a9496f2b8378d38d22d4f0d50339ca7f051b111.png",
+      "generation": "sha256:a21f72c65ae5f11cb809bc677a9496f2b8378d38d22d4f0d50339ca7f051b111",
+      "bytes": 3606302,
+      "sha256": "a21f72c65ae5f11cb809bc677a9496f2b8378d38d22d4f0d50339ca7f051b111",
+      "content_type": "image/png",
+      "updated": "2026-12-02T07:07:01.580935+00:00"
+    },
+    {
+      "path": "images/sprite_sheets/float_village_on_spree/c99bba97f55cb8c13a93b0b37d61e433e7e9b01397799e1e9ca971a917f8454c.png",
+      "category": "images/sprite_sheets",
+      "filename": "c99bba97f55cb8c13a93b0b37d61e433e7e9b01397799e1e9ca971a917f8454c.png",
+      "generation": "sha256:c99bba97f55cb8c13a93b0b37d61e433e7e9b01397799e1e9ca971a917f8454c",
+      "bytes": 3279105,
+      "sha256": "c99bba97f55cb8c13a93b0b37d61e433e7e9b01397799e1e9ca971a917f8454c",
+      "content_type": "image/png",
+      "updated": "2026-12-02T07:07:01.526982+00:00"
     },
     {
       "path": "images/sprite_sheets/mushroom_village_musician/268b0036110f209323e2af47c0680ab01aae8b352b77e22b77c14209e765393e.png",
