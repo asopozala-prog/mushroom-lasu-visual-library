@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "source_bucket": "mushroom-house-visual-assets",
-  "published_at": "2026-12-02T07:47:05.967430+00:00",
+  "published_at": "2026-12-02T07:50:20.686697+00:00",
   "assets": [
     {
       "path": "animations/gifs/butter_bread/2c9c322e54136e372f0ce4ee29c31e75438fd6a1d084c8a932c02cb35f6699e3.gif",
@@ -1318,6 +1318,78 @@
       "sha256": "c6ad37c4b53946afb3e3021af6ef6c6b12d41a104fb6ad38ccd91569f7c1ce99",
       "content_type": "image/gif",
       "updated": "2026-11-29T10:05:19.082526+00:00"
+    },
+    {
+      "path": "animations/gifs/silas_in_graveyard/4d77b34fc26e78b8eededd0d03012f962541b2c2d9b0dfeccaaf7b5aec8dbdb0.gif",
+      "category": "animations/gifs",
+      "filename": "4d77b34fc26e78b8eededd0d03012f962541b2c2d9b0dfeccaaf7b5aec8dbdb0.gif",
+      "generation": "sha256:4d77b34fc26e78b8eededd0d03012f962541b2c2d9b0dfeccaaf7b5aec8dbdb0",
+      "bytes": 599160,
+      "sha256": "4d77b34fc26e78b8eededd0d03012f962541b2c2d9b0dfeccaaf7b5aec8dbdb0",
+      "content_type": "image/gif",
+      "updated": "2026-12-02T07:50:20.677832+00:00",
+      "width": 314,
+      "height": 314
+    },
+    {
+      "path": "animations/gifs/silas_in_graveyard/784931a1cd040da41d308cd61a058ab13428392cb11bce25457908f1c84ac712.gif",
+      "category": "animations/gifs",
+      "filename": "784931a1cd040da41d308cd61a058ab13428392cb11bce25457908f1c84ac712.gif",
+      "generation": "sha256:784931a1cd040da41d308cd61a058ab13428392cb11bce25457908f1c84ac712",
+      "bytes": 582674,
+      "sha256": "784931a1cd040da41d308cd61a058ab13428392cb11bce25457908f1c84ac712",
+      "content_type": "image/gif",
+      "updated": "2026-12-02T07:50:20.678795+00:00",
+      "width": 314,
+      "height": 314
+    },
+    {
+      "path": "animations/gifs/silas_in_graveyard/88e729996d39645c86dfc4f88135124da08fedd8841fac84b5dc0acc5e6e4a16.gif",
+      "category": "animations/gifs",
+      "filename": "88e729996d39645c86dfc4f88135124da08fedd8841fac84b5dc0acc5e6e4a16.gif",
+      "generation": "sha256:88e729996d39645c86dfc4f88135124da08fedd8841fac84b5dc0acc5e6e4a16",
+      "bytes": 623664,
+      "sha256": "88e729996d39645c86dfc4f88135124da08fedd8841fac84b5dc0acc5e6e4a16",
+      "content_type": "image/gif",
+      "updated": "2026-12-02T07:50:20.685687+00:00",
+      "width": 314,
+      "height": 314
+    },
+    {
+      "path": "animations/gifs/silas_in_graveyard/c1cde70b502228dd2de964f6f38ef1d9420b1706becad727a4f8e42a8a8d43f9.gif",
+      "category": "animations/gifs",
+      "filename": "c1cde70b502228dd2de964f6f38ef1d9420b1706becad727a4f8e42a8a8d43f9.gif",
+      "generation": "sha256:c1cde70b502228dd2de964f6f38ef1d9420b1706becad727a4f8e42a8a8d43f9",
+      "bytes": 415800,
+      "sha256": "c1cde70b502228dd2de964f6f38ef1d9420b1706becad727a4f8e42a8a8d43f9",
+      "content_type": "image/gif",
+      "updated": "2026-12-02T07:50:20.684735+00:00",
+      "width": 314,
+      "height": 314
+    },
+    {
+      "path": "animations/gifs/silas_in_graveyard/c86ab7d42ac6a56c9fbabeadb00f5eb1d93dd993a309a46628a20acad4c8f56e.gif",
+      "category": "animations/gifs",
+      "filename": "c86ab7d42ac6a56c9fbabeadb00f5eb1d93dd993a309a46628a20acad4c8f56e.gif",
+      "generation": "sha256:c86ab7d42ac6a56c9fbabeadb00f5eb1d93dd993a309a46628a20acad4c8f56e",
+      "bytes": 576025,
+      "sha256": "c86ab7d42ac6a56c9fbabeadb00f5eb1d93dd993a309a46628a20acad4c8f56e",
+      "content_type": "image/gif",
+      "updated": "2026-12-02T07:50:20.682534+00:00",
+      "width": 314,
+      "height": 314
+    },
+    {
+      "path": "animations/gifs/silas_in_graveyard/dd676389ef6476e72b09864d43a81260be63c5ae74c868a8f6ae32f48fef09e1.gif",
+      "category": "animations/gifs",
+      "filename": "dd676389ef6476e72b09864d43a81260be63c5ae74c868a8f6ae32f48fef09e1.gif",
+      "generation": "sha256:dd676389ef6476e72b09864d43a81260be63c5ae74c868a8f6ae32f48fef09e1",
+      "bytes": 653182,
+      "sha256": "dd676389ef6476e72b09864d43a81260be63c5ae74c868a8f6ae32f48fef09e1",
+      "content_type": "image/gif",
+      "updated": "2026-12-02T07:50:20.681580+00:00",
+      "width": 314,
+      "height": 314
     },
     {
       "path": "animations/mp4/butter_bread/69a42dae43aa3f04139c58719ee3f15ec32a25c3926ef85b13d37b5d00403334.mp4",
