@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "source_bucket": "mushroom-house-visual-assets",
-  "published_at": "2026-12-02T07:07:50.442045+00:00",
+  "published_at": "2026-12-02T07:07:59.184865+00:00",
   "assets": [
     {
       "path": "animations/gifs/butter_bread/2c9c322e54136e372f0ce4ee29c31e75438fd6a1d084c8a932c02cb35f6699e3.gif",
@@ -322,6 +322,16 @@
       "sha256": "aa2431c3c2b961678ea9f5cdd7deb115dc40364eb5d47f186fa5342b189ab52e",
       "content_type": "image/gif",
       "updated": "2026-12-02T07:07:29.085286+00:00"
+    },
+    {
+      "path": "animations/gifs/float_village_on_spree/d947dc216483dd949bc2367c56e7ae05be3fa1376b98bd0e947623663bbab14a.gif",
+      "category": "animations/gifs",
+      "filename": "d947dc216483dd949bc2367c56e7ae05be3fa1376b98bd0e947623663bbab14a.gif",
+      "generation": "sha256:d947dc216483dd949bc2367c56e7ae05be3fa1376b98bd0e947623663bbab14a",
+      "bytes": 612484,
+      "sha256": "d947dc216483dd949bc2367c56e7ae05be3fa1376b98bd0e947623663bbab14a",
+      "content_type": "image/gif",
+      "updated": "2026-12-02T07:07:59.183499+00:00"
     },
     {
       "path": "animations/gifs/float_village_on_spree/fa882a6fa3995bc17768ecaff9275dc4a4f6ff9c640e5eb2ec9809a318661be9.gif",
