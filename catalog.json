@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "source_bucket": "mushroom-house-visual-assets",
-  "published_at": "2026-12-03T20:37:47.288569+00:00",
+  "published_at": "2026-12-03T20:37:53.858580+00:00",
   "assets": [
     {
       "path": "animations/gifs/butter_bread/2c9c322e54136e372f0ce4ee29c31e75438fd6a1d084c8a932c02cb35f6699e3.gif",
@@ -1114,6 +1114,16 @@
       "updated": "2026-12-02T07:55:05.272534+00:00",
       "width": 256,
       "height": 256
+    },
+    {
+      "path": "animations/gifs/mushroom_house/52ef2bb85747c4b4f6d62c457724b758294318c037e0c688919cc368854bf364.gif",
+      "category": "animations/gifs",
+      "filename": "52ef2bb85747c4b4f6d62c457724b758294318c037e0c688919cc368854bf364.gif",
+      "generation": "sha256:52ef2bb85747c4b4f6d62c457724b758294318c037e0c688919cc368854bf364",
+      "bytes": 620425,
+      "sha256": "52ef2bb85747c4b4f6d62c457724b758294318c037e0c688919cc368854bf364",
+      "content_type": "image/gif",
+      "updated": "2026-12-03T20:37:53.855085+00:00"
     },
     {
       "path": "animations/gifs/mushroom_house_home/52ef2bb85747c4b4f6d62c457724b758294318c037e0c688919cc368854bf364.gif",
