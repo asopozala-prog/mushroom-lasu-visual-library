@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "source_bucket": "mushroom-house-visual-assets",
-  "published_at": "2026-12-02T08:05:12.755712+00:00",
+  "published_at": "2026-12-03T20:21:57.385844+00:00",
   "assets": [
     {
       "path": "animations/gifs/butter_bread/2c9c322e54136e372f0ce4ee29c31e75438fd6a1d084c8a932c02cb35f6699e3.gif",
@@ -2894,6 +2894,26 @@
       "sha256": "c99bba97f55cb8c13a93b0b37d61e433e7e9b01397799e1e9ca971a917f8454c",
       "content_type": "image/png",
       "updated": "2026-12-02T07:07:01.526982+00:00"
+    },
+    {
+      "path": "images/sprite_sheets/mushroom_house_home/c7a0d84052785819b0882c86a1bcafdbdd480c9ec6a5b52c320cfceee122152c.png",
+      "category": "images/sprite_sheets",
+      "filename": "c7a0d84052785819b0882c86a1bcafdbdd480c9ec6a5b52c320cfceee122152c.png",
+      "generation": "sha256:c7a0d84052785819b0882c86a1bcafdbdd480c9ec6a5b52c320cfceee122152c",
+      "bytes": 3810148,
+      "sha256": "c7a0d84052785819b0882c86a1bcafdbdd480c9ec6a5b52c320cfceee122152c",
+      "content_type": "image/png",
+      "updated": "2026-12-03T20:21:57.362768+00:00"
+    },
+    {
+      "path": "images/sprite_sheets/mushroom_house_home/d0cb7ce7554c754d7b71950bd0f1aef1d4ab805525cbef519daa7e630b18a2ed.png",
+      "category": "images/sprite_sheets",
+      "filename": "d0cb7ce7554c754d7b71950bd0f1aef1d4ab805525cbef519daa7e630b18a2ed.png",
+      "generation": "sha256:d0cb7ce7554c754d7b71950bd0f1aef1d4ab805525cbef519daa7e630b18a2ed",
+      "bytes": 3449249,
+      "sha256": "d0cb7ce7554c754d7b71950bd0f1aef1d4ab805525cbef519daa7e630b18a2ed",
+      "content_type": "image/png",
+      "updated": "2026-12-03T20:21:57.384255+00:00"
     },
     {
       "path": "images/sprite_sheets/mushroom_village_musician/268b0036110f209323e2af47c0680ab01aae8b352b77e22b77c14209e765393e.png",
