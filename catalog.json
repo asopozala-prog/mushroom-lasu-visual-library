@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "source_bucket": "mushroom-house-visual-assets",
-  "published_at": "2026-12-03T20:52:34.143295+00:00",
+  "published_at": "2026-12-04T13:37:19.629529+00:00",
   "assets": [
     {
       "path": "animations/gifs/butter_bread/2c9c322e54136e372f0ce4ee29c31e75438fd6a1d084c8a932c02cb35f6699e3.gif",
@@ -2494,6 +2494,18 @@
       "updated": "2026-12-01T10:28:42.749694+00:00",
       "width": 1152,
       "height": 1536
+    },
+    {
+      "path": "images/covers/by_theme/ghost_nightjet_on_the_old_winter_rails/ghost_nightjet_on_the_old_winter_rails_01.png",
+      "category": "images/covers",
+      "filename": "ghost_nightjet_on_the_old_winter_rails_01.png",
+      "generation": "sha256:e508970dd5e1fdc5bc0e7ef4cb410e9a14a7e8a15b831f69522a5ef59a77e400",
+      "bytes": 2134694,
+      "sha256": "e508970dd5e1fdc5bc0e7ef4cb410e9a14a7e8a15b831f69522a5ef59a77e400",
+      "content_type": "image/png",
+      "updated": "2026-12-04T13:37:19.626710+00:00",
+      "width": 1536,
+      "height": 1024
     },
     {
       "path": "images/covers/by_theme/the_candle_can_hear_the_electricity/the_candle_can_hear_the_electricity_01.png",
