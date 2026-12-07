@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "source_bucket": "mushroom-house-visual-assets",
-  "published_at": "2026-12-07T19:44:04.351325+00:00",
+  "published_at": "2026-12-07T19:46:13.217550+00:00",
   "assets": [
     {
       "path": "animations/gifs/butter_bread/2c9c322e54136e372f0ce4ee29c31e75438fd6a1d084c8a932c02cb35f6699e3.gif",
@@ -1848,6 +1848,18 @@
       "height": 630
     },
     {
+      "path": "images/Lasu_images/glazialwandler/135ad39ce6ceb1089962ef84959065f2f369b8b86671338c4542b2d86abc6a01.png",
+      "category": "images/Lasu_images",
+      "filename": "135ad39ce6ceb1089962ef84959065f2f369b8b86671338c4542b2d86abc6a01.png",
+      "generation": "sha256:135ad39ce6ceb1089962ef84959065f2f369b8b86671338c4542b2d86abc6a01",
+      "bytes": 2381458,
+      "sha256": "135ad39ce6ceb1089962ef84959065f2f369b8b86671338c4542b2d86abc6a01",
+      "content_type": "image/png",
+      "updated": "2026-12-07T19:46:13.208451+00:00",
+      "width": 1024,
+      "height": 1536
+    },
+    {
       "path": "images/Lasu_images/glazialwandler/15eac17361d955e6deeaf04adc96aa26cdb74a888f4216e4e752b34fa50d8b07.png",
       "category": "images/Lasu_images",
       "filename": "15eac17361d955e6deeaf04adc96aa26cdb74a888f4216e4e752b34fa50d8b07.png",
@@ -1870,6 +1882,18 @@
       "updated": "2026-12-07T19:44:04.318746+00:00",
       "width": 1024,
       "height": 1536
+    },
+    {
+      "path": "images/Lasu_images/glazialwandler/1b945dc4bd98dd59a582b667d2877d2af0e7de4e2b6499656f80486eaf794849.png",
+      "category": "images/Lasu_images",
+      "filename": "1b945dc4bd98dd59a582b667d2877d2af0e7de4e2b6499656f80486eaf794849.png",
+      "generation": "sha256:1b945dc4bd98dd59a582b667d2877d2af0e7de4e2b6499656f80486eaf794849",
+      "bytes": 1564608,
+      "sha256": "1b945dc4bd98dd59a582b667d2877d2af0e7de4e2b6499656f80486eaf794849",
+      "content_type": "image/png",
+      "updated": "2026-12-07T19:46:13.185233+00:00",
+      "width": 1024,
+      "height": 1024
     },
     {
       "path": "images/Lasu_images/glazialwandler/1c780253e67d8148926a86d895d006ae8e4d98c3985a58a5dfb9928e2251720d.png",
@@ -1906,6 +1930,54 @@
       "updated": "2026-12-07T19:42:28.427318+00:00",
       "width": 1024,
       "height": 1024
+    },
+    {
+      "path": "images/Lasu_images/glazialwandler/343e459928c6e1fa7c9d93c4d5209fa1493176b93692e38b7d0ccab567f11dab.png",
+      "category": "images/Lasu_images",
+      "filename": "343e459928c6e1fa7c9d93c4d5209fa1493176b93692e38b7d0ccab567f11dab.png",
+      "generation": "sha256:343e459928c6e1fa7c9d93c4d5209fa1493176b93692e38b7d0ccab567f11dab",
+      "bytes": 1802669,
+      "sha256": "343e459928c6e1fa7c9d93c4d5209fa1493176b93692e38b7d0ccab567f11dab",
+      "content_type": "image/png",
+      "updated": "2026-12-07T19:46:13.211391+00:00",
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "path": "images/Lasu_images/glazialwandler/36b3c6f5a53c4089db091c065f4775059a936b1cf62b43222cf95547b2e91259.png",
+      "category": "images/Lasu_images",
+      "filename": "36b3c6f5a53c4089db091c065f4775059a936b1cf62b43222cf95547b2e91259.png",
+      "generation": "sha256:36b3c6f5a53c4089db091c065f4775059a936b1cf62b43222cf95547b2e91259",
+      "bytes": 2127261,
+      "sha256": "36b3c6f5a53c4089db091c065f4775059a936b1cf62b43222cf95547b2e91259",
+      "content_type": "image/png",
+      "updated": "2026-12-07T19:46:13.188529+00:00",
+      "width": 1024,
+      "height": 1536
+    },
+    {
+      "path": "images/Lasu_images/glazialwandler/4c25cd34bc5750d4677a8ea43538ec233aec3ee00ad0c44ce74acd3478a215df.png",
+      "category": "images/Lasu_images",
+      "filename": "4c25cd34bc5750d4677a8ea43538ec233aec3ee00ad0c44ce74acd3478a215df.png",
+      "generation": "sha256:4c25cd34bc5750d4677a8ea43538ec233aec3ee00ad0c44ce74acd3478a215df",
+      "bytes": 1398542,
+      "sha256": "4c25cd34bc5750d4677a8ea43538ec233aec3ee00ad0c44ce74acd3478a215df",
+      "content_type": "image/png",
+      "updated": "2026-12-07T19:46:13.182373+00:00",
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "path": "images/Lasu_images/glazialwandler/6ab5883036496566f1f0dcc981f11608745b216fb020344ca2a0f14bccf75640.png",
+      "category": "images/Lasu_images",
+      "filename": "6ab5883036496566f1f0dcc981f11608745b216fb020344ca2a0f14bccf75640.png",
+      "generation": "sha256:6ab5883036496566f1f0dcc981f11608745b216fb020344ca2a0f14bccf75640",
+      "bytes": 3318653,
+      "sha256": "6ab5883036496566f1f0dcc981f11608745b216fb020344ca2a0f14bccf75640",
+      "content_type": "image/png",
+      "updated": "2026-12-07T19:46:13.216156+00:00",
+      "width": 1024,
+      "height": 1536
     },
     {
       "path": "images/Lasu_images/glazialwandler/6d89487ab88620165f641f4f08ebc42e669c259268e32ef4b21191f36f6ebfdc.png",
@@ -2028,6 +2100,18 @@
       "height": 1536
     },
     {
+      "path": "images/Lasu_images/glazialwandler/a185a85837b8919182a20416ecbd2cbb6b1107846162b278c3d659ed4e6e7fa5.png",
+      "category": "images/Lasu_images",
+      "filename": "a185a85837b8919182a20416ecbd2cbb6b1107846162b278c3d659ed4e6e7fa5.png",
+      "generation": "sha256:a185a85837b8919182a20416ecbd2cbb6b1107846162b278c3d659ed4e6e7fa5",
+      "bytes": 2093159,
+      "sha256": "a185a85837b8919182a20416ecbd2cbb6b1107846162b278c3d659ed4e6e7fa5",
+      "content_type": "image/png",
+      "updated": "2026-12-07T19:46:13.204828+00:00",
+      "width": 1024,
+      "height": 1536
+    },
+    {
       "path": "images/Lasu_images/glazialwandler/a33129495279b1c48bf26a49b534fe54a170190042390f5db4e370d0a6efc6f1.png",
       "category": "images/Lasu_images",
       "filename": "a33129495279b1c48bf26a49b534fe54a170190042390f5db4e370d0a6efc6f1.png",
@@ -2038,6 +2122,18 @@
       "updated": "2026-12-07T19:44:04.340846+00:00",
       "width": 1024,
       "height": 1024
+    },
+    {
+      "path": "images/Lasu_images/glazialwandler/a39a75ef0ba596f589b49caace8526be8b1982930a552c758edb4bb0e6ee5bcc.png",
+      "category": "images/Lasu_images",
+      "filename": "a39a75ef0ba596f589b49caace8526be8b1982930a552c758edb4bb0e6ee5bcc.png",
+      "generation": "sha256:a39a75ef0ba596f589b49caace8526be8b1982930a552c758edb4bb0e6ee5bcc",
+      "bytes": 3170679,
+      "sha256": "a39a75ef0ba596f589b49caace8526be8b1982930a552c758edb4bb0e6ee5bcc",
+      "content_type": "image/png",
+      "updated": "2026-12-07T19:46:13.198203+00:00",
+      "width": 1024,
+      "height": 1536
     },
     {
       "path": "images/Lasu_images/glazialwandler/a7ad8daa5d20f44549b621b8cacaf9a3c19a5ca72502f134f5964937d9b38b10.png",
@@ -2062,6 +2158,30 @@
       "updated": "2026-12-07T19:42:28.424035+00:00",
       "width": 1024,
       "height": 1024
+    },
+    {
+      "path": "images/Lasu_images/glazialwandler/bc1c6ab52389fbf5a1ef19dc0e0dc004b963b1839acad75de94fde8bc8bbba2a.png",
+      "category": "images/Lasu_images",
+      "filename": "bc1c6ab52389fbf5a1ef19dc0e0dc004b963b1839acad75de94fde8bc8bbba2a.png",
+      "generation": "sha256:bc1c6ab52389fbf5a1ef19dc0e0dc004b963b1839acad75de94fde8bc8bbba2a",
+      "bytes": 1423457,
+      "sha256": "bc1c6ab52389fbf5a1ef19dc0e0dc004b963b1839acad75de94fde8bc8bbba2a",
+      "content_type": "image/png",
+      "updated": "2026-12-07T19:46:13.179678+00:00",
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "path": "images/Lasu_images/glazialwandler/c8eb74433d99c0c0731fa5001051269a3acd709b2500561cf4dcc137501fec5a.png",
+      "category": "images/Lasu_images",
+      "filename": "c8eb74433d99c0c0731fa5001051269a3acd709b2500561cf4dcc137501fec5a.png",
+      "generation": "sha256:c8eb74433d99c0c0731fa5001051269a3acd709b2500561cf4dcc137501fec5a",
+      "bytes": 3242614,
+      "sha256": "c8eb74433d99c0c0731fa5001051269a3acd709b2500561cf4dcc137501fec5a",
+      "content_type": "image/png",
+      "updated": "2026-12-07T19:46:13.193502+00:00",
+      "width": 1024,
+      "height": 1536
     },
     {
       "path": "images/Lasu_images/glazialwandler/dfefb81515f4661d7f8ed95a46d5f6961ceac786c0b038972acc0679f09b1fbd.png",
@@ -2122,6 +2242,18 @@
       "updated": "2026-12-07T19:44:04.323974+00:00",
       "width": 1024,
       "height": 1024
+    },
+    {
+      "path": "images/Lasu_images/glazialwandler/f44a8aec2a896977b02e491c72452e3da14f5963260bdaaa12ee481744c090b1.png",
+      "category": "images/Lasu_images",
+      "filename": "f44a8aec2a896977b02e491c72452e3da14f5963260bdaaa12ee481744c090b1.png",
+      "generation": "sha256:f44a8aec2a896977b02e491c72452e3da14f5963260bdaaa12ee481744c090b1",
+      "bytes": 2333229,
+      "sha256": "f44a8aec2a896977b02e491c72452e3da14f5963260bdaaa12ee481744c090b1",
+      "content_type": "image/png",
+      "updated": "2026-12-07T19:46:13.201633+00:00",
+      "width": 1024,
+      "height": 1536
     },
     {
       "path": "images/Lasu_images/glazialwandler/fe293a3ddaa091c75d6cc65d7846883d3c631872f9e26e652a2c056cb024963b.png",
