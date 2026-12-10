@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "source_bucket": "mushroom-house-visual-assets",
-  "published_at": "2026-12-07T19:48:40.462893+00:00",
+  "published_at": "2026-12-10T07:44:10.895488+00:00",
   "assets": [
     {
       "path": "animations/gifs/butter_bread/2c9c322e54136e372f0ce4ee29c31e75438fd6a1d084c8a932c02cb35f6699e3.gif",
@@ -2806,6 +2806,18 @@
       "updated": "2026-11-29T10:34:15.440915+00:00",
       "width": 1024,
       "height": 1024
+    },
+    {
+      "path": "images/Lasu_images/mushroom_house_studio/59af7b7ae7a67de89e8d82014f5be92b4325c6b414a91d8bcff3327b7b765380.png",
+      "category": "images/Lasu_images",
+      "filename": "59af7b7ae7a67de89e8d82014f5be92b4325c6b414a91d8bcff3327b7b765380.png",
+      "generation": "sha256:59af7b7ae7a67de89e8d82014f5be92b4325c6b414a91d8bcff3327b7b765380",
+      "bytes": 2790858,
+      "sha256": "59af7b7ae7a67de89e8d82014f5be92b4325c6b414a91d8bcff3327b7b765380",
+      "content_type": "image/png",
+      "updated": "2026-12-10T07:44:10.894065+00:00",
+      "width": 1672,
+      "height": 941
     },
     {
       "path": "images/Lasu_images/mushroom_house_studio/5feaf0a2d73b16df8dd9ac8695eeec238132cc1d08077bd5083fd37fa22475e8.png",
