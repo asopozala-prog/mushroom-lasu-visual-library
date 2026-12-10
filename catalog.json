@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "source_bucket": "mushroom-house-visual-assets",
-  "published_at": "2026-12-10T07:44:10.895488+00:00",
+  "published_at": "2026-12-10T21:46:12.198372+00:00",
   "assets": [
     {
       "path": "animations/gifs/butter_bread/2c9c322e54136e372f0ce4ee29c31e75438fd6a1d084c8a932c02cb35f6699e3.gif",
@@ -2664,6 +2664,18 @@
       "height": 1024
     },
     {
+      "path": "images/Lasu_images/mushroom_house_studio/1ac24b317ab94592b316c22819444254650a47a23d47a702edfab40b193fa5ce.png",
+      "category": "images/Lasu_images",
+      "filename": "1ac24b317ab94592b316c22819444254650a47a23d47a702edfab40b193fa5ce.png",
+      "generation": "sha256:1ac24b317ab94592b316c22819444254650a47a23d47a702edfab40b193fa5ce",
+      "bytes": 2822941,
+      "sha256": "1ac24b317ab94592b316c22819444254650a47a23d47a702edfab40b193fa5ce",
+      "content_type": "image/png",
+      "updated": "2026-12-10T21:46:12.189389+00:00",
+      "width": 1672,
+      "height": 941
+    },
+    {
       "path": "images/Lasu_images/mushroom_house_studio/1bc0603c9b64ace224bce3b35648a86bbb509e50e4c71c043bf9c6fde674c713.png",
       "category": "images/Lasu_images",
       "filename": "1bc0603c9b64ace224bce3b35648a86bbb509e50e4c71c043bf9c6fde674c713.png",
@@ -2674,6 +2686,18 @@
       "updated": "2026-11-29T10:32:55.044222+00:00",
       "width": 1024,
       "height": 1536
+    },
+    {
+      "path": "images/Lasu_images/mushroom_house_studio/1e1ed90a08b2e5d35b03aa69fecd602a0588e71d8d2ce6966cf0b7d4732ee1c7.png",
+      "category": "images/Lasu_images",
+      "filename": "1e1ed90a08b2e5d35b03aa69fecd602a0588e71d8d2ce6966cf0b7d4732ee1c7.png",
+      "generation": "sha256:1e1ed90a08b2e5d35b03aa69fecd602a0588e71d8d2ce6966cf0b7d4732ee1c7",
+      "bytes": 2959172,
+      "sha256": "1e1ed90a08b2e5d35b03aa69fecd602a0588e71d8d2ce6966cf0b7d4732ee1c7",
+      "content_type": "image/png",
+      "updated": "2026-12-10T21:46:12.196262+00:00",
+      "width": 1672,
+      "height": 941
     },
     {
       "path": "images/Lasu_images/mushroom_house_studio/2048e3beaaed9afe3309bc6b455d650a87c2cb2cb030845a8f092670d1048495.png",
