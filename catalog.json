@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "source_bucket": "mushroom-house-visual-assets",
-  "published_at": "2026-12-12T07:58:49.770208+00:00",
+  "published_at": "2026-12-12T08:24:49.261460+00:00",
   "assets": [
     {
       "path": "animations/gifs/butter_bread/2c9c322e54136e372f0ce4ee29c31e75438fd6a1d084c8a932c02cb35f6699e3.gif",
@@ -1848,6 +1848,56 @@
       "height": 630
     },
     {
+      "path": "images/Lasu_images/flicker_in_wander/15ffd1e5ace7a1f3d0072d67fd57abdd8556849382b31a81c0f7b7216cccf90e.png",
+      "category": "images/Lasu_images",
+      "filename": "15ffd1e5ace7a1f3d0072d67fd57abdd8556849382b31a81c0f7b7216cccf90e.png",
+      "generation": "sha256:15ffd1e5ace7a1f3d0072d67fd57abdd8556849382b31a81c0f7b7216cccf90e",
+      "bytes": 2465585,
+      "sha256": "15ffd1e5ace7a1f3d0072d67fd57abdd8556849382b31a81c0f7b7216cccf90e",
+      "content_type": "image/png",
+      "updated": "2026-12-12T08:24:49.255555+00:00"
+    },
+    {
+      "path": "images/Lasu_images/flicker_in_wander/19d14b28cc9dc99ac869bd0020a811f7af328aaeb24393df9a5354f0085a30e2.png",
+      "category": "images/Lasu_images",
+      "filename": "19d14b28cc9dc99ac869bd0020a811f7af328aaeb24393df9a5354f0085a30e2.png",
+      "generation": "sha256:19d14b28cc9dc99ac869bd0020a811f7af328aaeb24393df9a5354f0085a30e2",
+      "bytes": 3139893,
+      "sha256": "19d14b28cc9dc99ac869bd0020a811f7af328aaeb24393df9a5354f0085a30e2",
+      "content_type": "image/png",
+      "updated": "2026-12-12T08:24:43.745572+00:00"
+    },
+    {
+      "path": "images/Lasu_images/flicker_in_wander/1ac24b317ab94592b316c22819444254650a47a23d47a702edfab40b193fa5ce.png",
+      "category": "images/Lasu_images",
+      "filename": "1ac24b317ab94592b316c22819444254650a47a23d47a702edfab40b193fa5ce.png",
+      "generation": "sha256:1ac24b317ab94592b316c22819444254650a47a23d47a702edfab40b193fa5ce",
+      "bytes": 2822941,
+      "sha256": "1ac24b317ab94592b316c22819444254650a47a23d47a702edfab40b193fa5ce",
+      "content_type": "image/png",
+      "updated": "2026-12-12T08:24:41.590009+00:00"
+    },
+    {
+      "path": "images/Lasu_images/flicker_in_wander/1e1ed90a08b2e5d35b03aa69fecd602a0588e71d8d2ce6966cf0b7d4732ee1c7.png",
+      "category": "images/Lasu_images",
+      "filename": "1e1ed90a08b2e5d35b03aa69fecd602a0588e71d8d2ce6966cf0b7d4732ee1c7.png",
+      "generation": "sha256:1e1ed90a08b2e5d35b03aa69fecd602a0588e71d8d2ce6966cf0b7d4732ee1c7",
+      "bytes": 2959172,
+      "sha256": "1e1ed90a08b2e5d35b03aa69fecd602a0588e71d8d2ce6966cf0b7d4732ee1c7",
+      "content_type": "image/png",
+      "updated": "2026-12-12T08:24:40.531346+00:00"
+    },
+    {
+      "path": "images/Lasu_images/flicker_in_wander/300f40fb876deee770a119a89125ce770a6482a5106b2340004b6f98fa6816f8.png",
+      "category": "images/Lasu_images",
+      "filename": "300f40fb876deee770a119a89125ce770a6482a5106b2340004b6f98fa6816f8.png",
+      "generation": "sha256:300f40fb876deee770a119a89125ce770a6482a5106b2340004b6f98fa6816f8",
+      "bytes": 2829465,
+      "sha256": "300f40fb876deee770a119a89125ce770a6482a5106b2340004b6f98fa6816f8",
+      "content_type": "image/png",
+      "updated": "2026-12-12T08:24:45.952966+00:00"
+    },
+    {
       "path": "images/Lasu_images/flicker_in_wander/42747f70c78bb688c6b6ae8892581f10d4e0956f6a3a87c0225a371ec8a9a14c.png",
       "category": "images/Lasu_images",
       "filename": "42747f70c78bb688c6b6ae8892581f10d4e0956f6a3a87c0225a371ec8a9a14c.png",
@@ -1860,6 +1910,36 @@
       "height": 941
     },
     {
+      "path": "images/Lasu_images/flicker_in_wander/59af7b7ae7a67de89e8d82014f5be92b4325c6b414a91d8bcff3327b7b765380.png",
+      "category": "images/Lasu_images",
+      "filename": "59af7b7ae7a67de89e8d82014f5be92b4325c6b414a91d8bcff3327b7b765380.png",
+      "generation": "sha256:59af7b7ae7a67de89e8d82014f5be92b4325c6b414a91d8bcff3327b7b765380",
+      "bytes": 2790858,
+      "sha256": "59af7b7ae7a67de89e8d82014f5be92b4325c6b414a91d8bcff3327b7b765380",
+      "content_type": "image/png",
+      "updated": "2026-12-12T08:24:42.508200+00:00"
+    },
+    {
+      "path": "images/Lasu_images/flicker_in_wander/731bd9d74efe7bb986f824ee1b68ec01bfec7a3a0a87f4a3a285bc14fd3f1c05.png",
+      "category": "images/Lasu_images",
+      "filename": "731bd9d74efe7bb986f824ee1b68ec01bfec7a3a0a87f4a3a285bc14fd3f1c05.png",
+      "generation": "sha256:731bd9d74efe7bb986f824ee1b68ec01bfec7a3a0a87f4a3a285bc14fd3f1c05",
+      "bytes": 3132555,
+      "sha256": "731bd9d74efe7bb986f824ee1b68ec01bfec7a3a0a87f4a3a285bc14fd3f1c05",
+      "content_type": "image/png",
+      "updated": "2026-12-12T08:24:47.280730+00:00"
+    },
+    {
+      "path": "images/Lasu_images/flicker_in_wander/866d6c06b223e48ac87852046f9a530c2ebe7443d7162f43c7195474afe40807.png",
+      "category": "images/Lasu_images",
+      "filename": "866d6c06b223e48ac87852046f9a530c2ebe7443d7162f43c7195474afe40807.png",
+      "generation": "sha256:866d6c06b223e48ac87852046f9a530c2ebe7443d7162f43c7195474afe40807",
+      "bytes": 2617145,
+      "sha256": "866d6c06b223e48ac87852046f9a530c2ebe7443d7162f43c7195474afe40807",
+      "content_type": "image/png",
+      "updated": "2026-12-12T08:24:48.251303+00:00"
+    },
+    {
       "path": "images/Lasu_images/flicker_in_wander/9af311055b15c2663709f40e6e0df2199c9fbf4c126ec75129647595724182bb.png",
       "category": "images/Lasu_images",
       "filename": "9af311055b15c2663709f40e6e0df2199c9fbf4c126ec75129647595724182bb.png",
@@ -1870,6 +1950,16 @@
       "updated": "2026-12-12T07:58:49.762600+00:00",
       "width": 1672,
       "height": 941
+    },
+    {
+      "path": "images/Lasu_images/flicker_in_wander/ac2cc2cc6120d8129841ac529aacc32eced1358e8a6093a12966b43b29744116.png",
+      "category": "images/Lasu_images",
+      "filename": "ac2cc2cc6120d8129841ac529aacc32eced1358e8a6093a12966b43b29744116.png",
+      "generation": "sha256:ac2cc2cc6120d8129841ac529aacc32eced1358e8a6093a12966b43b29744116",
+      "bytes": 2759529,
+      "sha256": "ac2cc2cc6120d8129841ac529aacc32eced1358e8a6093a12966b43b29744116",
+      "content_type": "image/png",
+      "updated": "2026-12-12T08:24:44.805064+00:00"
     },
     {
       "path": "images/Lasu_images/glazialwandler/008acfd342fad89d9ddb81a86c6619b14069d790a3ff0c146ac7614c8fda0ea3.png",
@@ -2673,7 +2763,8 @@
       "content_type": "image/png",
       "updated": "2026-12-05T07:26:05.403648+00:00",
       "width": 1122,
-      "height": 1402
+      "height": 1402,
+      "workspace_archived": true
     },
     {
       "path": "images/Lasu_images/mushroom_house_studio/19d14b28cc9dc99ac869bd0020a811f7af328aaeb24393df9a5354f0085a30e2.png",
@@ -2685,7 +2776,8 @@
       "content_type": "image/png",
       "updated": "2026-12-07T12:20:46.251273+00:00",
       "width": 1536,
-      "height": 1024
+      "height": 1024,
+      "workspace_archived": true
     },
     {
       "path": "images/Lasu_images/mushroom_house_studio/1ac24b317ab94592b316c22819444254650a47a23d47a702edfab40b193fa5ce.png",
@@ -2697,7 +2789,8 @@
       "content_type": "image/png",
       "updated": "2026-12-10T21:46:12.189389+00:00",
       "width": 1672,
-      "height": 941
+      "height": 941,
+      "workspace_archived": true
     },
     {
       "path": "images/Lasu_images/mushroom_house_studio/1bc0603c9b64ace224bce3b35648a86bbb509e50e4c71c043bf9c6fde674c713.png",
@@ -2721,7 +2814,8 @@
       "content_type": "image/png",
       "updated": "2026-12-10T21:46:12.196262+00:00",
       "width": 1672,
-      "height": 941
+      "height": 941,
+      "workspace_archived": true
     },
     {
       "path": "images/Lasu_images/mushroom_house_studio/2048e3beaaed9afe3309bc6b455d650a87c2cb2cb030845a8f092670d1048495.png",
@@ -2805,7 +2899,8 @@
       "content_type": "image/png",
       "updated": "2026-12-05T07:26:05.446801+00:00",
       "width": 1672,
-      "height": 941
+      "height": 941,
+      "workspace_archived": true
     },
     {
       "path": "images/Lasu_images/mushroom_house_studio/37c15647cbd865eba868821a366fbf3e693e83873ae33ac34d0ce18cda2ed092.png",
@@ -2865,7 +2960,8 @@
       "content_type": "image/png",
       "updated": "2026-12-10T07:44:10.894065+00:00",
       "width": 1672,
-      "height": 941
+      "height": 941,
+      "workspace_archived": true
     },
     {
       "path": "images/Lasu_images/mushroom_house_studio/5feaf0a2d73b16df8dd9ac8695eeec238132cc1d08077bd5083fd37fa22475e8.png",
@@ -2901,7 +2997,8 @@
       "content_type": "image/png",
       "updated": "2026-12-05T07:26:05.432098+00:00",
       "width": 1448,
-      "height": 1086
+      "height": 1086,
+      "workspace_archived": true
     },
     {
       "path": "images/Lasu_images/mushroom_house_studio/81199dccf02e429e5c85d245ef48809ac137f829c6aa3759142b27e446437bb5.png",
@@ -2925,7 +3022,8 @@
       "content_type": "image/png",
       "updated": "2026-12-05T07:26:05.416418+00:00",
       "width": 1122,
-      "height": 1402
+      "height": 1402,
+      "workspace_archived": true
     },
     {
       "path": "images/Lasu_images/mushroom_house_studio/88dbe2edd7105100bc55e4c9858c37845ee8b848fc9d919c4549b0d0ab0a72b0.png",
@@ -3069,7 +3167,8 @@
       "content_type": "image/png",
       "updated": "2026-12-07T08:15:44.829561+00:00",
       "width": 1672,
-      "height": 941
+      "height": 941,
+      "workspace_archived": true
     },
     {
       "path": "images/Lasu_images/mushroom_house_studio/ae197b91a63d927cc457a715d31052224401eec3c5913fd3f1585f54e6cf5fe0.png",
