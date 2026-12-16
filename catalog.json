@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "source_bucket": "mushroom-house-visual-assets",
-  "published_at": "2026-12-12T08:24:49.261460+00:00",
+  "published_at": "2026-12-16T22:02:35.933621+00:00",
   "assets": [
     {
       "path": "animations/gifs/butter_bread/2c9c322e54136e372f0ce4ee29c31e75438fd6a1d084c8a932c02cb35f6699e3.gif",
@@ -1846,6 +1846,42 @@
       "updated": "2026-12-02T08:05:12.753752+00:00",
       "width": 1254,
       "height": 630
+    },
+    {
+      "path": "images/Lasu_images/cover_uploads/96cd738cf88fa131e5d879cc993eb87deaff4b4a428d3f61af770dfd63f05e67.png",
+      "category": "images/Lasu_images",
+      "filename": "96cd738cf88fa131e5d879cc993eb87deaff4b4a428d3f61af770dfd63f05e67.png",
+      "generation": "sha256:96cd738cf88fa131e5d879cc993eb87deaff4b4a428d3f61af770dfd63f05e67",
+      "bytes": 2485531,
+      "sha256": "96cd738cf88fa131e5d879cc993eb87deaff4b4a428d3f61af770dfd63f05e67",
+      "content_type": "image/png",
+      "updated": "2026-12-16T22:02:35.924439+00:00",
+      "width": 1671,
+      "height": 941
+    },
+    {
+      "path": "images/Lasu_images/cover_uploads/9bfb98d7f525f9266d18b36bce16dd38fed8d7667c5ba251030cb530d2e17378.png",
+      "category": "images/Lasu_images",
+      "filename": "9bfb98d7f525f9266d18b36bce16dd38fed8d7667c5ba251030cb530d2e17378.png",
+      "generation": "sha256:9bfb98d7f525f9266d18b36bce16dd38fed8d7667c5ba251030cb530d2e17378",
+      "bytes": 2265600,
+      "sha256": "9bfb98d7f525f9266d18b36bce16dd38fed8d7667c5ba251030cb530d2e17378",
+      "content_type": "image/png",
+      "updated": "2026-12-16T22:02:35.932023+00:00",
+      "width": 1670,
+      "height": 942
+    },
+    {
+      "path": "images/Lasu_images/cover_uploads/f4dab94c165706edfff7b82268f0d1ff413d8ffdba514feca6d8d3427c14075e.png",
+      "category": "images/Lasu_images",
+      "filename": "f4dab94c165706edfff7b82268f0d1ff413d8ffdba514feca6d8d3427c14075e.png",
+      "generation": "sha256:f4dab94c165706edfff7b82268f0d1ff413d8ffdba514feca6d8d3427c14075e",
+      "bytes": 2641873,
+      "sha256": "f4dab94c165706edfff7b82268f0d1ff413d8ffdba514feca6d8d3427c14075e",
+      "content_type": "image/png",
+      "updated": "2026-12-16T22:02:35.916002+00:00",
+      "width": 1672,
+      "height": 941
     },
     {
       "path": "images/Lasu_images/flicker_in_wander/15ffd1e5ace7a1f3d0072d67fd57abdd8556849382b31a81c0f7b7216cccf90e.png",
