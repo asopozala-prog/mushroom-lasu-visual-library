@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "source_bucket": "mushroom-house-visual-assets",
-  "published_at": "2026-12-16T22:02:35.933621+00:00",
+  "published_at": "2026-12-18T12:04:53.875105+00:00",
   "assets": [
     {
       "path": "animations/gifs/butter_bread/2c9c322e54136e372f0ce4ee29c31e75438fd6a1d084c8a932c02cb35f6699e3.gif",
@@ -522,6 +522,66 @@
       "sha256": "64d625cc27eb17b726e27560cecd6afb2cf18e6dd4f5bab1b51f833b595d078e",
       "content_type": "image/gif",
       "updated": "2026-11-20T18:08:17.681000+00:00"
+    },
+    {
+      "path": "animations/gifs/flicker_in_wander/3595e122ffaf0becffb0cdf685f5572065b3a77c356fced0eb1b460b2fdefd2c.gif",
+      "category": "animations/gifs",
+      "filename": "3595e122ffaf0becffb0cdf685f5572065b3a77c356fced0eb1b460b2fdefd2c.gif",
+      "generation": "sha256:3595e122ffaf0becffb0cdf685f5572065b3a77c356fced0eb1b460b2fdefd2c",
+      "bytes": 614072,
+      "sha256": "3595e122ffaf0becffb0cdf685f5572065b3a77c356fced0eb1b460b2fdefd2c",
+      "content_type": "image/gif",
+      "updated": "2026-12-18T12:04:53.855754+00:00",
+      "width": 418,
+      "height": 236
+    },
+    {
+      "path": "animations/gifs/flicker_in_wander/608c2ca267600f734b94c8e1f598bcfb1eabc75a53e5131374f587df606ebdce.gif",
+      "category": "animations/gifs",
+      "filename": "608c2ca267600f734b94c8e1f598bcfb1eabc75a53e5131374f587df606ebdce.gif",
+      "generation": "sha256:608c2ca267600f734b94c8e1f598bcfb1eabc75a53e5131374f587df606ebdce",
+      "bytes": 357267,
+      "sha256": "608c2ca267600f734b94c8e1f598bcfb1eabc75a53e5131374f587df606ebdce",
+      "content_type": "image/gif",
+      "updated": "2026-12-18T12:04:53.862721+00:00",
+      "width": 418,
+      "height": 236
+    },
+    {
+      "path": "animations/gifs/flicker_in_wander/74cd140aa492c8667005196489f59fc3e8d480970f1612228d7469c770109d84.gif",
+      "category": "animations/gifs",
+      "filename": "74cd140aa492c8667005196489f59fc3e8d480970f1612228d7469c770109d84.gif",
+      "generation": "sha256:74cd140aa492c8667005196489f59fc3e8d480970f1612228d7469c770109d84",
+      "bytes": 589722,
+      "sha256": "74cd140aa492c8667005196489f59fc3e8d480970f1612228d7469c770109d84",
+      "content_type": "image/gif",
+      "updated": "2026-12-18T12:04:53.859203+00:00",
+      "width": 418,
+      "height": 236
+    },
+    {
+      "path": "animations/gifs/flicker_in_wander/8012e4811efee43e2b69dca8ba01fe6ae2c7e017be20c1938c529fe2feb2f15a.gif",
+      "category": "animations/gifs",
+      "filename": "8012e4811efee43e2b69dca8ba01fe6ae2c7e017be20c1938c529fe2feb2f15a.gif",
+      "generation": "sha256:8012e4811efee43e2b69dca8ba01fe6ae2c7e017be20c1938c529fe2feb2f15a",
+      "bytes": 608476,
+      "sha256": "8012e4811efee43e2b69dca8ba01fe6ae2c7e017be20c1938c529fe2feb2f15a",
+      "content_type": "image/gif",
+      "updated": "2026-12-18T12:04:53.861723+00:00",
+      "width": 418,
+      "height": 236
+    },
+    {
+      "path": "animations/gifs/flicker_in_wander/a57e0ac2e479e88f729e3f1922e37857c79cd0bd91ea7d198e413bdb730bb52f.gif",
+      "category": "animations/gifs",
+      "filename": "a57e0ac2e479e88f729e3f1922e37857c79cd0bd91ea7d198e413bdb730bb52f.gif",
+      "generation": "sha256:a57e0ac2e479e88f729e3f1922e37857c79cd0bd91ea7d198e413bdb730bb52f",
+      "bytes": 590408,
+      "sha256": "a57e0ac2e479e88f729e3f1922e37857c79cd0bd91ea7d198e413bdb730bb52f",
+      "content_type": "image/gif",
+      "updated": "2026-12-18T12:04:53.854689+00:00",
+      "width": 418,
+      "height": 236
     },
     {
       "path": "animations/gifs/float_village_on_spree/02e6588a6d0c267f9fe14349aa1eb2a919349b4abf8e441d6c593ac6e02de90a.gif",
@@ -1964,6 +2024,30 @@
       "sha256": "731bd9d74efe7bb986f824ee1b68ec01bfec7a3a0a87f4a3a285bc14fd3f1c05",
       "content_type": "image/png",
       "updated": "2026-12-12T08:24:47.280730+00:00"
+    },
+    {
+      "path": "images/Lasu_images/flicker_in_wander/73de4f26a50380cde4e052366f72236da788c2b1578fefcdb7d0f2e88b6f5b89.png",
+      "category": "images/Lasu_images",
+      "filename": "73de4f26a50380cde4e052366f72236da788c2b1578fefcdb7d0f2e88b6f5b89.png",
+      "generation": "sha256:73de4f26a50380cde4e052366f72236da788c2b1578fefcdb7d0f2e88b6f5b89",
+      "bytes": 2733699,
+      "sha256": "73de4f26a50380cde4e052366f72236da788c2b1578fefcdb7d0f2e88b6f5b89",
+      "content_type": "image/png",
+      "updated": "2026-12-18T12:04:53.873060+00:00",
+      "width": 1672,
+      "height": 941
+    },
+    {
+      "path": "images/Lasu_images/flicker_in_wander/8268cb67b106d2a559ff21b2d9066f7c26a2b85d9546fb9265a72a23d4a43595.png",
+      "category": "images/Lasu_images",
+      "filename": "8268cb67b106d2a559ff21b2d9066f7c26a2b85d9546fb9265a72a23d4a43595.png",
+      "generation": "sha256:8268cb67b106d2a559ff21b2d9066f7c26a2b85d9546fb9265a72a23d4a43595",
+      "bytes": 2934365,
+      "sha256": "8268cb67b106d2a559ff21b2d9066f7c26a2b85d9546fb9265a72a23d4a43595",
+      "content_type": "image/png",
+      "updated": "2026-12-18T12:04:53.868027+00:00",
+      "width": 1672,
+      "height": 941
     },
     {
       "path": "images/Lasu_images/flicker_in_wander/866d6c06b223e48ac87852046f9a530c2ebe7443d7162f43c7195474afe40807.png",
